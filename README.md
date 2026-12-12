@@ -2,8 +2,6 @@
 
 Esta carpeta contiene la estructura inicial, configuración del entorno, dependencias de PHP y utilidades base (Helpers y Middlewares) del proyecto **HelpDesk ESPEU**.
 
-## Estado del Avance: Completado (100%)
-
 ### Archivos y Componentes Implementados
 
 1. **Gestión de Dependencias y Entorno**
