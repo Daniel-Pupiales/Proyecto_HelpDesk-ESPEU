@@ -1,0 +1,22 @@
+# Dependencias Composer
+/vendor/
+
+# Variables de entorno y credenciales
+.env
+.env.local
+.env.*.local
+
+# Archivos generados en tiempo de ejecución (QR PNG temporales o caché)
+/public/storage/qr/*.png
+!/public/storage/qr/.gitkeep
+/storage/logs/*.log
+!/storage/logs/.gitkeep
+/storage/sessions/*
+!/storage/sessions/.gitkeep
+
+# Sistema operativo y editores
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.swp
