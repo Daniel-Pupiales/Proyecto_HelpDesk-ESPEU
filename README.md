@@ -1,27 +1,23 @@
-# Parte 01: Inicialización Base y Configuración
+# HelpDesk ESPEU — Avance Acumulado (Hasta Parte 02: Base de Datos y Modelos)
 
-Esta carpeta contiene la estructura inicial, configuración del entorno, dependencias de PHP y utilidades base (Helpers y Middlewares) del proyecto **HelpDesk ESPEU**.
+Documentación progresiva del proyecto **HelpDesk ESPEU**, cubriendo desde la inicialización base hasta la capa de base de datos y modelos.
 
-### Archivos y Componentes Implementados
+---
 
-1. **Gestión de Dependencias y Entorno**
-   - `composer.json` y `composer.lock`: Definición y bloqueo de dependencias PHP (`mongodb/mongodb`, `endroid/qr-code`, `dompdf/dompdf`, etc.).
-   - `.env.example`: Plantilla de variables de entorno para conexión a MongoDB, URL base y configuración de la aplicación.
+## 1. Inicialización Base y Configuración (`01_inicializacion_base`)
+- **Dependencias y Entorno**: `composer.json`, `composer.lock`, `.env.example`.
+- **Configuración**: `config/app.php`, `config/database.php`.
+- **Punto de Entrada**: `public/index.php`, `public/router.php`, `public/.htaccess`.
+- **Núcleo, Helpers y Middlewares**: `src/bootstrap.php`, `Response.php`, `Session.php`, `Validator.php`, `ViewHelper.php`, `AuthMiddleware.php`, `RoleMiddleware.php`.
 
-2. **Configuración (`config/`)**
-   - `config/app.php`: Configuración general de la aplicación, zona horaria y parámetros globales.
-   - `config/database.php`: Configuración de conexión a MongoDB.
-
-3. **Punto de Entrada y Enrutamiento Público (`public/`)**
-   - `public/index.php`: Punto de entrada principal de la aplicación.
-   - `public/router.php`: Enrutador para el servidor integrado de PHP (`php -S`).
-   - `public/.htaccess`: Reglas de reescritura para Apache.
-
-4. **Núcleo, Helpers y Middlewares (`src/`)**
-   - `src/bootstrap.php`: Inicialización de autoloading, variables de entorno y configuración.
-   - `src/Helpers/Response.php`: Estandarización de respuestas JSON y códigos de estado HTTP.
-   - `src/Helpers/Session.php`: Manejo de sesiones de usuario.
-   - `src/Helpers/Validator.php`: Validación de datos de entrada.
-   - `src/Helpers/ViewHelper.php`: Funciones auxiliares para las vistas PHP.
-   - `src/Middleware/AuthMiddleware.php`: Verificación de autenticación de usuarios.
-   - `src/Middleware/RoleMiddleware.php`: Control de acceso basado en roles (RBAC).
+## 2. Base de Datos y Modelos (`02_database_y_modelos`)
+- **Scripts de Base de Datos (`database/`)**:
+  - `database/init_indexes.php`: Creación de índices optimizados en MongoDB para `usuarios`, `activos` y `tickets`.
+  - `database/seed.php`: Poblado inicial con usuarios, activos TI y tickets de ejemplo.
+  - `database/export_json.php`: Exportación de colecciones a JSON.
+- **Respaldos JSON (`database/export/`)**: `usuarios.json`, `activos.json`, `tickets.json`.
+- **Modelos (`src/Models/`)**:
+  - `BaseModel.php`: Operaciones base de acceso a MongoDB.
+  - `UsuarioModel.php`: Gestión de usuarios, roles y credenciales.
+  - `ActivoModel.php`: Gestión de activos TI, códigos QR y ubicaciones.
+  - `TicketModel.php`: Gestión de tickets con documentos anidados (`comentarios`, `historial_estados`).
