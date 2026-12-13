@@ -1,32 +1,24 @@
-# HelpDesk ESPEU — Avance
+# HelpDesk ESPEU — Avance Acumulado (Hasta Parte 04: Frontend, Vistas y Estilos)
 
-Documentación progresiva del proyecto **HelpDesk ESPEU**, cubriendo la inicialización, base de datos/modelos y la capa completa de API REST y servicios backend.
+Documentación progresiva del proyecto **HelpDesk ESPEU**, cubriendo el backend completo (inicialización, base de datos, API y servicios) más las vistas principales, estilos y scripts base del frontend.
 
 ---
 
 ## 1. Inicialización Base y Configuración (`01_inicializacion_base`)
-- **Dependencias y Entorno**: `composer.json`, `composer.lock`, `.env.example`.
-- **Configuración**: `config/app.php`, `config/database.php`.
-- **Punto de Entrada**: `public/index.php`, `public/router.php`, `public/.htaccess`.
-- **Núcleo, Helpers y Middlewares**: `src/bootstrap.php`, `Response.php`, `Session.php`, `Validator.php`, `ViewHelper.php`, `AuthMiddleware.php`, `RoleMiddleware.php`.
+- Dependencias (`composer.json`, `.env.example`), configuración (`app.php`, `database.php`), enrutamiento público (`index.php`, `router.php`, `.htaccess`), helpers y middlewares (`AuthMiddleware`, `RoleMiddleware`).
 
 ## 2. Base de Datos y Modelos (`02_database_y_modelos`)
-- **Scripts de Base de Datos**: `init_indexes.php`, `seed.php`, `export_json.php` y respaldos en `database/export/` (`usuarios.json`, `activos.json`, `tickets.json`).
-- **Modelos (`src/Models/`)**: `BaseModel.php`, `UsuarioModel.php`, `ActivoModel.php`, `TicketModel.php`.
+- Scripts de MongoDB (`init_indexes.php`, `seed.php`, `export_json.php`), exportaciones JSON y modelos (`BaseModel`, `UsuarioModel`, `ActivoModel`, `TicketModel`).
 
 ## 3. API y Servicios Backend (`03_api_y_servicios_backend`)
-- **Puntos de Entrada API (`public/api/`)**: `index.php`, `activos.php`.
-- **Enrutamiento (`src/Routes/`)**: `api.php` con rutas REST (`GET`, `POST`, `PUT`, `PATCH`, `DELETE`).
-- **Controladores (`src/Controllers/`)**:
-  - `AuthController.php`: Autenticación y sesión.
-  - `UsuarioController.php`: CRUD de usuarios y técnicos.
-  - `ActivoController.php`: CRUD de activos TI y consulta por QR.
-  - `TicketController.php`: Gestión de tickets, estados, asignación y comentarios.
-  - `DashboardController.php`: Métricas y estadísticas.
-  - `ReporteController.php`: Generación de actas en PDF.
-- **Servicios de Negocio (`src/Services/`)**:
-  - `AuthService.php`: Validación de credenciales.
-  - `SlaService.php`: Cálculo de SLA por prioridad (`Crítica`, `Alta`, `Media`, `Baja`) y semáforo.
-  - `QrService.php`: Generación de códigos QR con `endroid/qr-code`.
-  - `AnalyticsService.php`: Aggregation Pipelines de MongoDB para el dashboard.
-  - `PdfService.php`: Actas de cierre en PDF con `dompdf/dompdf`.
+- Rutas REST (`src/Routes/api.php`), controladores (`Auth`, `Usuario`, `Activo`, `Ticket`, `Dashboard`, `Reporte`) y servicios (`AuthService`, `SlaService`, `QrService`, `AnalyticsService`, `PdfService`).
+
+## 4. Frontend, Vistas y Estilos (`04_frontend_vistas_y_estilos`)
+- **Vistas Principales (`public/`)**:
+  - `login.php`: Pantalla de inicio de sesión.
+  - `dashboard.php`: Panel analítico con tarjetas de resumen y gráficos.
+  - `tickets.php`: Gestión, creación, filtrado y seguimiento de tickets.
+  - `activos.php`: Inventario y administración de activos TI.
+  - `tecnicos.php`: Gestión de técnicos y carga de trabajo.
+- **Estilos (`public/assets/css/`)**: `app.css` con diseño responsivo y semáforos SLA sobre Bootstrap 5.
+- **JavaScript Base (`public/assets/js/`)**: `api.js` (cliente HTTP `fetch`), `layout.js` (navegación y sesión) y `login.js` (autenticación).
