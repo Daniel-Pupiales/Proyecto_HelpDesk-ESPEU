@@ -1,0 +1,1207 @@
+[
+    {
+        "_id": {
+            "$oid": "6758000000000000000000c9"
+        },
+        "codigo_ticket": "TKT-2026-0001",
+        "titulo": "Caída intermitente de enlaces en puerto troncal",
+        "descripcion": "Los puertos 12 al 24 pierden conectividad cada 10 minutos.",
+        "prioridad": "Crítica",
+        "estado": "Abierto",
+        "activo_id": {
+            "$oid": "67580000000000000000006d"
+        },
+        "activo_codigo": "ACT-SWI02-009",
+        "activo_nombre": "Switch Aruba Instant On 1930 24G",
+        "solicitante_id": {
+            "$oid": "675800000000000000000006"
+        },
+        "solicitante_nombre": "Mateo Villacís",
+        "solicitante_email": "estudiante@espeu.edu.ec",
+        "tecnico_id": {
+            "$oid": "675800000000000000000001"
+        },
+        "tecnico_nombre": "Carlos Mendoza",
+        "sla_horas": 2,
+        "fecha_creacion": {
+            "$date": "2026-12-10T15:30:00-05:00"
+        },
+        "fecha_limite_sla": {
+            "$date": "2026-12-10T17:30:00-05:00"
+        },
+        "fecha_primera_atencion": null,
+        "fecha_resolucion": null,
+        "sla_cumplido": null,
+        "comentarios": [
+            {
+                "id": "cmt0001",
+                "usuario_id": {
+                    "$oid": "675800000000000000000001"
+                },
+                "usuario_nombre": "Carlos Mendoza",
+                "usuario_rol": "admin_tecnico",
+                "mensaje": "Seguimiento técnico registrado sobre el equipo ACT-SWI02-009.",
+                "fecha": {
+                    "$date": "2026-12-10T16:10:00-05:00"
+                }
+            }
+        ],
+        "historial_estados": [
+            {
+                "estado_anterior": null,
+                "estado_nuevo": "Abierto",
+                "usuario_id": {
+                    "$oid": "675800000000000000000006"
+                },
+                "usuario_nombre": "Mateo Villacís",
+                "observacion": "Ticket registrado en el sistema.",
+                "fecha": {
+                    "$date": "2026-12-10T15:30:00-05:00"
+                }
+            }
+        ],
+        "updated_at": {
+            "$date": "2026-12-10T16:00:00-05:00"
+        }
+    },
+    {
+        "_id": {
+            "$oid": "6758000000000000000000ca"
+        },
+        "codigo_ticket": "TKT-2026-0002",
+        "titulo": "Proyector no detecta señal HDMI en Aula Magna",
+        "descripcion": "El proyector muestra pantalla azul sin señal HDMI.",
+        "prioridad": "Alta",
+        "estado": "En Proceso",
+        "activo_id": {
+            "$oid": "67580000000000000000006a"
+        },
+        "activo_codigo": "ACT-PRO01-006",
+        "activo_nombre": "Proyector Epson PowerLite X49",
+        "solicitante_id": {
+            "$oid": "675800000000000000000005"
+        },
+        "solicitante_nombre": "María Paredes",
+        "solicitante_email": "docente@espeu.edu.ec",
+        "tecnico_id": {
+            "$oid": "675800000000000000000003"
+        },
+        "tecnico_nombre": "Javier Morales",
+        "sla_horas": 4,
+        "fecha_creacion": {
+            "$date": "2026-12-10T12:40:00-05:00"
+        },
+        "fecha_limite_sla": {
+            "$date": "2026-12-10T16:40:00-05:00"
+        },
+        "fecha_primera_atencion": {
+            "$date": "2026-12-10T13:05:00-05:00"
+        },
+        "fecha_resolucion": null,
+        "sla_cumplido": null,
+        "comentarios": [
+            {
+                "id": "cmt0002",
+                "usuario_id": {
+                    "$oid": "675800000000000000000003"
+                },
+                "usuario_nombre": "Javier Morales",
+                "usuario_rol": "admin_tecnico",
+                "mensaje": "Seguimiento técnico registrado sobre el equipo ACT-PRO01-006.",
+                "fecha": {
+                    "$date": "2026-12-10T13:20:00-05:00"
+                }
+            }
+        ],
+        "historial_estados": [
+            {
+                "estado_anterior": null,
+                "estado_nuevo": "Abierto",
+                "usuario_id": {
+                    "$oid": "675800000000000000000005"
+                },
+                "usuario_nombre": "María Paredes",
+                "observacion": "Ticket registrado en el sistema.",
+                "fecha": {
+                    "$date": "2026-12-10T12:40:00-05:00"
+                }
+            }
+        ],
+        "updated_at": {
+            "$date": "2026-12-10T16:00:00-05:00"
+        }
+    },
+    {
+        "_id": {
+            "$oid": "6758000000000000000000cb"
+        },
+        "codigo_ticket": "TKT-2026-0003",
+        "titulo": "Access Point biblioteca sin emisión SSID institucional",
+        "descripcion": "Pérdida total de Wi-Fi en el ala norte de la biblioteca.",
+        "prioridad": "Crítica",
+        "estado": "Abierto",
+        "activo_id": {
+            "$oid": "67580000000000000000006f"
+        },
+        "activo_codigo": "ACT-OTR02-011",
+        "activo_nombre": "Punto de Acceso Ubiquiti UniFi U6 Pro",
+        "solicitante_id": {
+            "$oid": "675800000000000000000006"
+        },
+        "solicitante_nombre": "Mateo Villacís",
+        "solicitante_email": "estudiante@espeu.edu.ec",
+        "tecnico_id": null,
+        "tecnico_nombre": null,
+        "sla_horas": 2,
+        "fecha_creacion": {
+            "$date": "2026-12-10T13:00:00-05:00"
+        },
+        "fecha_limite_sla": {
+            "$date": "2026-12-10T15:00:00-05:00"
+        },
+        "fecha_primera_atencion": null,
+        "fecha_resolucion": null,
+        "sla_cumplido": null,
+        "comentarios": [],
+        "historial_estados": [
+            {
+                "estado_anterior": null,
+                "estado_nuevo": "Abierto",
+                "usuario_id": {
+                    "$oid": "675800000000000000000006"
+                },
+                "usuario_nombre": "Mateo Villacís",
+                "observacion": "Ticket registrado en el sistema.",
+                "fecha": {
+                    "$date": "2026-12-10T13:00:00-05:00"
+                }
+            }
+        ],
+        "updated_at": {
+            "$date": "2026-12-10T16:00:00-05:00"
+        }
+    },
+    {
+        "_id": {
+            "$oid": "6758000000000000000000cc"
+        },
+        "codigo_ticket": "TKT-2026-0004",
+        "titulo": "Atasco recurrente en bandeja de impresión Dúplex",
+        "descripcion": "La impresora detiene la impresión en modo doble cara.",
+        "prioridad": "Media",
+        "estado": "En Proceso",
+        "activo_id": {
+            "$oid": "675800000000000000000068"
+        },
+        "activo_codigo": "ACT-IMP01-004",
+        "activo_nombre": "Impresora Multifunción HP LaserJet Pro",
+        "solicitante_id": {
+            "$oid": "675800000000000000000005"
+        },
+        "solicitante_nombre": "María Paredes",
+        "solicitante_email": "docente@espeu.edu.ec",
+        "tecnico_id": {
+            "$oid": "675800000000000000000003"
+        },
+        "tecnico_nombre": "Javier Morales",
+        "sla_horas": 12,
+        "fecha_creacion": {
+            "$date": "2026-12-10T14:00:00-05:00"
+        },
+        "fecha_limite_sla": {
+            "$date": "2026-12-11T02:00:00-05:00"
+        },
+        "fecha_primera_atencion": {
+            "$date": "2026-12-10T14:25:00-05:00"
+        },
+        "fecha_resolucion": null,
+        "sla_cumplido": null,
+        "comentarios": [
+            {
+                "id": "cmt0004",
+                "usuario_id": {
+                    "$oid": "675800000000000000000003"
+                },
+                "usuario_nombre": "Javier Morales",
+                "usuario_rol": "admin_tecnico",
+                "mensaje": "Seguimiento técnico registrado sobre el equipo ACT-IMP01-004.",
+                "fecha": {
+                    "$date": "2026-12-10T14:40:00-05:00"
+                }
+            }
+        ],
+        "historial_estados": [
+            {
+                "estado_anterior": null,
+                "estado_nuevo": "Abierto",
+                "usuario_id": {
+                    "$oid": "675800000000000000000005"
+                },
+                "usuario_nombre": "María Paredes",
+                "observacion": "Ticket registrado en el sistema.",
+                "fecha": {
+                    "$date": "2026-12-10T14:00:00-05:00"
+                }
+            }
+        ],
+        "updated_at": {
+            "$date": "2026-12-10T16:00:00-05:00"
+        }
+    },
+    {
+        "_id": {
+            "$oid": "6758000000000000000000cd"
+        },
+        "codigo_ticket": "TKT-2026-0005",
+        "titulo": "Actualización de compiladores y Docker en estación de lab",
+        "descripcion": "Actualizar JDK 21 y herramientas de virtualización.",
+        "prioridad": "Baja",
+        "estado": "En Proceso",
+        "activo_id": {
+            "$oid": "675800000000000000000065"
+        },
+        "activo_codigo": "ACT-LAB01-001",
+        "activo_nombre": "Laptop Dell Latitude 5430 #01",
+        "solicitante_id": {
+            "$oid": "675800000000000000000005"
+        },
+        "solicitante_nombre": "María Paredes",
+        "solicitante_email": "docente@espeu.edu.ec",
+        "tecnico_id": {
+            "$oid": "675800000000000000000002"
+        },
+        "tecnico_nombre": "Lucía Andrade",
+        "sla_horas": 24,
+        "fecha_creacion": {
+            "$date": "2026-12-09T20:00:00-05:00"
+        },
+        "fecha_limite_sla": {
+            "$date": "2026-12-10T20:00:00-05:00"
+        },
+        "fecha_primera_atencion": {
+            "$date": "2026-12-09T20:25:00-05:00"
+        },
+        "fecha_resolucion": null,
+        "sla_cumplido": null,
+        "comentarios": [
+            {
+                "id": "cmt0005",
+                "usuario_id": {
+                    "$oid": "675800000000000000000002"
+                },
+                "usuario_nombre": "Lucía Andrade",
+                "usuario_rol": "admin_tecnico",
+                "mensaje": "Seguimiento técnico registrado sobre el equipo ACT-LAB01-001.",
+                "fecha": {
+                    "$date": "2026-12-09T20:40:00-05:00"
+                }
+            }
+        ],
+        "historial_estados": [
+            {
+                "estado_anterior": null,
+                "estado_nuevo": "Abierto",
+                "usuario_id": {
+                    "$oid": "675800000000000000000005"
+                },
+                "usuario_nombre": "María Paredes",
+                "observacion": "Ticket registrado en el sistema.",
+                "fecha": {
+                    "$date": "2026-12-09T20:00:00-05:00"
+                }
+            }
+        ],
+        "updated_at": {
+            "$date": "2026-12-10T16:00:00-05:00"
+        }
+    },
+    {
+        "_id": {
+            "$oid": "6758000000000000000000ce"
+        },
+        "codigo_ticket": "TKT-2026-0006",
+        "titulo": "Pantalla parpadea al mover la bisagra de la laptop",
+        "descripcion": "Posible falso contacto en cable flex de video.",
+        "prioridad": "Media",
+        "estado": "Abierto",
+        "activo_id": {
+            "$oid": "675800000000000000000066"
+        },
+        "activo_codigo": "ACT-LAB01-002",
+        "activo_nombre": "Laptop HP ProBook 450 G9 #02",
+        "solicitante_id": {
+            "$oid": "675800000000000000000006"
+        },
+        "solicitante_nombre": "Mateo Villacís",
+        "solicitante_email": "estudiante@espeu.edu.ec",
+        "tecnico_id": {
+            "$oid": "675800000000000000000002"
+        },
+        "tecnico_nombre": "Lucía Andrade",
+        "sla_horas": 12,
+        "fecha_creacion": {
+            "$date": "2026-12-10T00:00:00-05:00"
+        },
+        "fecha_limite_sla": {
+            "$date": "2026-12-10T12:00:00-05:00"
+        },
+        "fecha_primera_atencion": null,
+        "fecha_resolucion": null,
+        "sla_cumplido": null,
+        "comentarios": [
+            {
+                "id": "cmt0006",
+                "usuario_id": {
+                    "$oid": "675800000000000000000002"
+                },
+                "usuario_nombre": "Lucía Andrade",
+                "usuario_rol": "admin_tecnico",
+                "mensaje": "Seguimiento técnico registrado sobre el equipo ACT-LAB01-002.",
+                "fecha": {
+                    "$date": "2026-12-10T00:40:00-05:00"
+                }
+            }
+        ],
+        "historial_estados": [
+            {
+                "estado_anterior": null,
+                "estado_nuevo": "Abierto",
+                "usuario_id": {
+                    "$oid": "675800000000000000000006"
+                },
+                "usuario_nombre": "Mateo Villacís",
+                "observacion": "Ticket registrado en el sistema.",
+                "fecha": {
+                    "$date": "2026-12-10T00:00:00-05:00"
+                }
+            }
+        ],
+        "updated_at": {
+            "$date": "2026-12-10T16:00:00-05:00"
+        }
+    },
+    {
+        "_id": {
+            "$oid": "6758000000000000000000cf"
+        },
+        "codigo_ticket": "TKT-2026-0007",
+        "titulo": "Error de controlador de red Ethernet tras actualización",
+        "descripcion": "El equipo perdió conectividad cableada.",
+        "prioridad": "Alta",
+        "estado": "Resuelto",
+        "activo_id": {
+            "$oid": "675800000000000000000067"
+        },
+        "activo_codigo": "ACT-DOC02-003",
+        "activo_nombre": "Laptop Lenovo ThinkPad T14",
+        "solicitante_id": {
+            "$oid": "675800000000000000000005"
+        },
+        "solicitante_nombre": "María Paredes",
+        "solicitante_email": "docente@espeu.edu.ec",
+        "tecnico_id": {
+            "$oid": "675800000000000000000002"
+        },
+        "tecnico_nombre": "Lucía Andrade",
+        "sla_horas": 4,
+        "fecha_creacion": {
+            "$date": "2026-12-08T16:00:00-05:00"
+        },
+        "fecha_limite_sla": {
+            "$date": "2026-12-08T20:00:00-05:00"
+        },
+        "fecha_primera_atencion": {
+            "$date": "2026-12-08T16:25:00-05:00"
+        },
+        "fecha_resolucion": {
+            "$date": "2026-12-08T18:00:00-05:00"
+        },
+        "sla_cumplido": true,
+        "comentarios": [
+            {
+                "id": "cmt0007",
+                "usuario_id": {
+                    "$oid": "675800000000000000000002"
+                },
+                "usuario_nombre": "Lucía Andrade",
+                "usuario_rol": "admin_tecnico",
+                "mensaje": "Seguimiento técnico registrado sobre el equipo ACT-DOC02-003.",
+                "fecha": {
+                    "$date": "2026-12-08T16:40:00-05:00"
+                }
+            }
+        ],
+        "historial_estados": [
+            {
+                "estado_anterior": null,
+                "estado_nuevo": "Abierto",
+                "usuario_id": {
+                    "$oid": "675800000000000000000005"
+                },
+                "usuario_nombre": "María Paredes",
+                "observacion": "Ticket registrado en el sistema.",
+                "fecha": {
+                    "$date": "2026-12-08T16:00:00-05:00"
+                }
+            }
+        ],
+        "updated_at": {
+            "$date": "2026-12-08T18:00:00-05:00"
+        }
+    },
+    {
+        "_id": {
+            "$oid": "6758000000000000000000d0"
+        },
+        "codigo_ticket": "TKT-2026-0008",
+        "titulo": "Alerta de sobrecarga en UPS del rack principal",
+        "descripcion": "Advertencia de batería baja tras corte eléctrico.",
+        "prioridad": "Crítica",
+        "estado": "Cerrado",
+        "activo_id": {
+            "$oid": "67580000000000000000006e"
+        },
+        "activo_codigo": "ACT-OTR01-010",
+        "activo_nombre": "UPS APC Smart-UPS 3000VA",
+        "solicitante_id": {
+            "$oid": "675800000000000000000006"
+        },
+        "solicitante_nombre": "Mateo Villacís",
+        "solicitante_email": "estudiante@espeu.edu.ec",
+        "tecnico_id": {
+            "$oid": "675800000000000000000001"
+        },
+        "tecnico_nombre": "Carlos Mendoza",
+        "sla_horas": 2,
+        "fecha_creacion": {
+            "$date": "2026-12-07T16:00:00-05:00"
+        },
+        "fecha_limite_sla": {
+            "$date": "2026-12-07T18:00:00-05:00"
+        },
+        "fecha_primera_atencion": {
+            "$date": "2026-12-07T16:25:00-05:00"
+        },
+        "fecha_resolucion": {
+            "$date": "2026-12-07T17:20:00-05:00"
+        },
+        "sla_cumplido": true,
+        "comentarios": [
+            {
+                "id": "cmt0008",
+                "usuario_id": {
+                    "$oid": "675800000000000000000001"
+                },
+                "usuario_nombre": "Carlos Mendoza",
+                "usuario_rol": "admin_tecnico",
+                "mensaje": "Seguimiento técnico registrado sobre el equipo ACT-OTR01-010.",
+                "fecha": {
+                    "$date": "2026-12-07T16:40:00-05:00"
+                }
+            }
+        ],
+        "historial_estados": [
+            {
+                "estado_anterior": null,
+                "estado_nuevo": "Abierto",
+                "usuario_id": {
+                    "$oid": "675800000000000000000006"
+                },
+                "usuario_nombre": "Mateo Villacís",
+                "observacion": "Ticket registrado en el sistema.",
+                "fecha": {
+                    "$date": "2026-12-07T16:00:00-05:00"
+                }
+            }
+        ],
+        "updated_at": {
+            "$date": "2026-12-07T17:20:00-05:00"
+        }
+    },
+    {
+        "_id": {
+            "$oid": "6758000000000000000000d1"
+        },
+        "codigo_ticket": "TKT-2026-0009",
+        "titulo": "Cabezal de impresión obstruido en color magenta",
+        "descripcion": "Los reportes impresos salen con líneas horizontales.",
+        "prioridad": "Media",
+        "estado": "Cerrado",
+        "activo_id": {
+            "$oid": "675800000000000000000069"
+        },
+        "activo_codigo": "ACT-IMP02-005",
+        "activo_nombre": "Impresora Epson EcoTank L6270",
+        "solicitante_id": {
+            "$oid": "675800000000000000000005"
+        },
+        "solicitante_nombre": "María Paredes",
+        "solicitante_email": "docente@espeu.edu.ec",
+        "tecnico_id": {
+            "$oid": "675800000000000000000003"
+        },
+        "tecnico_nombre": "Javier Morales",
+        "sla_horas": 12,
+        "fecha_creacion": {
+            "$date": "2026-12-02T16:00:00-05:00"
+        },
+        "fecha_limite_sla": {
+            "$date": "2026-12-03T04:00:00-05:00"
+        },
+        "fecha_primera_atencion": {
+            "$date": "2026-12-02T16:25:00-05:00"
+        },
+        "fecha_resolucion": {
+            "$date": "2026-12-03T07:00:00-05:00"
+        },
+        "sla_cumplido": false,
+        "comentarios": [
+            {
+                "id": "cmt0009",
+                "usuario_id": {
+                    "$oid": "675800000000000000000003"
+                },
+                "usuario_nombre": "Javier Morales",
+                "usuario_rol": "admin_tecnico",
+                "mensaje": "Seguimiento técnico registrado sobre el equipo ACT-IMP02-005.",
+                "fecha": {
+                    "$date": "2026-12-02T16:40:00-05:00"
+                }
+            }
+        ],
+        "historial_estados": [
+            {
+                "estado_anterior": null,
+                "estado_nuevo": "Abierto",
+                "usuario_id": {
+                    "$oid": "675800000000000000000005"
+                },
+                "usuario_nombre": "María Paredes",
+                "observacion": "Ticket registrado en el sistema.",
+                "fecha": {
+                    "$date": "2026-12-02T16:00:00-05:00"
+                }
+            }
+        ],
+        "updated_at": {
+            "$date": "2026-12-03T07:00:00-05:00"
+        }
+    },
+    {
+        "_id": {
+            "$oid": "6758000000000000000000d2"
+        },
+        "codigo_ticket": "TKT-2026-0010",
+        "titulo": "Calibración de enfoque y trapezoide en proyector",
+        "descripcion": "Imagen proyectada inclinada respecto al telón.",
+        "prioridad": "Baja",
+        "estado": "Cerrado",
+        "activo_id": {
+            "$oid": "67580000000000000000006b"
+        },
+        "activo_codigo": "ACT-PRO02-007",
+        "activo_nombre": "Proyector BenQ MW560",
+        "solicitante_id": {
+            "$oid": "675800000000000000000005"
+        },
+        "solicitante_nombre": "María Paredes",
+        "solicitante_email": "docente@espeu.edu.ec",
+        "tecnico_id": {
+            "$oid": "675800000000000000000003"
+        },
+        "tecnico_nombre": "Javier Morales",
+        "sla_horas": 24,
+        "fecha_creacion": {
+            "$date": "2026-12-01T16:00:00-05:00"
+        },
+        "fecha_limite_sla": {
+            "$date": "2026-12-02T16:00:00-05:00"
+        },
+        "fecha_primera_atencion": {
+            "$date": "2026-12-01T16:25:00-05:00"
+        },
+        "fecha_resolucion": {
+            "$date": "2026-12-01T21:00:00-05:00"
+        },
+        "sla_cumplido": true,
+        "comentarios": [
+            {
+                "id": "cmt0010",
+                "usuario_id": {
+                    "$oid": "675800000000000000000003"
+                },
+                "usuario_nombre": "Javier Morales",
+                "usuario_rol": "admin_tecnico",
+                "mensaje": "Seguimiento técnico registrado sobre el equipo ACT-PRO02-007.",
+                "fecha": {
+                    "$date": "2026-12-01T16:40:00-05:00"
+                }
+            }
+        ],
+        "historial_estados": [
+            {
+                "estado_anterior": null,
+                "estado_nuevo": "Abierto",
+                "usuario_id": {
+                    "$oid": "675800000000000000000005"
+                },
+                "usuario_nombre": "María Paredes",
+                "observacion": "Ticket registrado en el sistema.",
+                "fecha": {
+                    "$date": "2026-12-01T16:00:00-05:00"
+                }
+            }
+        ],
+        "updated_at": {
+            "$date": "2026-12-01T21:00:00-05:00"
+        }
+    },
+    {
+        "_id": {
+            "$oid": "6758000000000000000000d3"
+        },
+        "codigo_ticket": "TKT-2026-0011",
+        "titulo": "Configuración de VLAN académica en puertos 1-12",
+        "descripcion": "Segmentar tráfico del laboratorio de seguridad.",
+        "prioridad": "Alta",
+        "estado": "Resuelto",
+        "activo_id": {
+            "$oid": "67580000000000000000006c"
+        },
+        "activo_codigo": "ACT-SWI01-008",
+        "activo_nombre": "Switch Cisco Catalyst 2960-X 48P",
+        "solicitante_id": {
+            "$oid": "675800000000000000000006"
+        },
+        "solicitante_nombre": "Mateo Villacís",
+        "solicitante_email": "estudiante@espeu.edu.ec",
+        "tecnico_id": {
+            "$oid": "675800000000000000000001"
+        },
+        "tecnico_nombre": "Carlos Mendoza",
+        "sla_horas": 4,
+        "fecha_creacion": {
+            "$date": "2026-11-30T16:00:00-05:00"
+        },
+        "fecha_limite_sla": {
+            "$date": "2026-11-30T20:00:00-05:00"
+        },
+        "fecha_primera_atencion": {
+            "$date": "2026-11-30T16:25:00-05:00"
+        },
+        "fecha_resolucion": {
+            "$date": "2026-11-30T19:00:00-05:00"
+        },
+        "sla_cumplido": true,
+        "comentarios": [
+            {
+                "id": "cmt0011",
+                "usuario_id": {
+                    "$oid": "675800000000000000000001"
+                },
+                "usuario_nombre": "Carlos Mendoza",
+                "usuario_rol": "admin_tecnico",
+                "mensaje": "Seguimiento técnico registrado sobre el equipo ACT-SWI01-008.",
+                "fecha": {
+                    "$date": "2026-11-30T16:40:00-05:00"
+                }
+            }
+        ],
+        "historial_estados": [
+            {
+                "estado_anterior": null,
+                "estado_nuevo": "Abierto",
+                "usuario_id": {
+                    "$oid": "675800000000000000000006"
+                },
+                "usuario_nombre": "Mateo Villacís",
+                "observacion": "Ticket registrado en el sistema.",
+                "fecha": {
+                    "$date": "2026-11-30T16:00:00-05:00"
+                }
+            }
+        ],
+        "updated_at": {
+            "$date": "2026-11-30T19:00:00-05:00"
+        }
+    },
+    {
+        "_id": {
+            "$oid": "6758000000000000000000d4"
+        },
+        "codigo_ticket": "TKT-2026-0012",
+        "titulo": "Fallo de arranque en SSD de laptop de laboratorio",
+        "descripcion": "Error No Bootable Device al encender.",
+        "prioridad": "Crítica",
+        "estado": "Cerrado",
+        "activo_id": {
+            "$oid": "675800000000000000000070"
+        },
+        "activo_codigo": "ACT-LAB02-012",
+        "activo_nombre": "Laptop Asus ExpertBook B1",
+        "solicitante_id": {
+            "$oid": "675800000000000000000006"
+        },
+        "solicitante_nombre": "Mateo Villacís",
+        "solicitante_email": "estudiante@espeu.edu.ec",
+        "tecnico_id": {
+            "$oid": "675800000000000000000002"
+        },
+        "tecnico_nombre": "Lucía Andrade",
+        "sla_horas": 2,
+        "fecha_creacion": {
+            "$date": "2026-11-25T16:00:00-05:00"
+        },
+        "fecha_limite_sla": {
+            "$date": "2026-11-25T18:00:00-05:00"
+        },
+        "fecha_primera_atencion": {
+            "$date": "2026-11-25T16:25:00-05:00"
+        },
+        "fecha_resolucion": {
+            "$date": "2026-11-25T20:00:00-05:00"
+        },
+        "sla_cumplido": false,
+        "comentarios": [
+            {
+                "id": "cmt0012",
+                "usuario_id": {
+                    "$oid": "675800000000000000000002"
+                },
+                "usuario_nombre": "Lucía Andrade",
+                "usuario_rol": "admin_tecnico",
+                "mensaje": "Seguimiento técnico registrado sobre el equipo ACT-LAB02-012.",
+                "fecha": {
+                    "$date": "2026-11-25T16:40:00-05:00"
+                }
+            }
+        ],
+        "historial_estados": [
+            {
+                "estado_anterior": null,
+                "estado_nuevo": "Abierto",
+                "usuario_id": {
+                    "$oid": "675800000000000000000006"
+                },
+                "usuario_nombre": "Mateo Villacís",
+                "observacion": "Ticket registrado en el sistema.",
+                "fecha": {
+                    "$date": "2026-11-25T16:00:00-05:00"
+                }
+            }
+        ],
+        "updated_at": {
+            "$date": "2026-11-25T20:00:00-05:00"
+        }
+    },
+    {
+        "_id": {
+            "$oid": "6758000000000000000000d5"
+        },
+        "codigo_ticket": "TKT-2026-0013",
+        "titulo": "Sustitución de batería agotada en laptop docente",
+        "descripcion": "La batería no retiene carga más de 10 minutos.",
+        "prioridad": "Media",
+        "estado": "Cerrado",
+        "activo_id": {
+            "$oid": "675800000000000000000067"
+        },
+        "activo_codigo": "ACT-DOC02-003",
+        "activo_nombre": "Laptop Lenovo ThinkPad T14",
+        "solicitante_id": {
+            "$oid": "675800000000000000000005"
+        },
+        "solicitante_nombre": "María Paredes",
+        "solicitante_email": "docente@espeu.edu.ec",
+        "tecnico_id": {
+            "$oid": "675800000000000000000002"
+        },
+        "tecnico_nombre": "Lucía Andrade",
+        "sla_horas": 12,
+        "fecha_creacion": {
+            "$date": "2026-11-23T16:00:00-05:00"
+        },
+        "fecha_limite_sla": {
+            "$date": "2026-11-24T04:00:00-05:00"
+        },
+        "fecha_primera_atencion": {
+            "$date": "2026-11-23T16:25:00-05:00"
+        },
+        "fecha_resolucion": {
+            "$date": "2026-11-23T22:00:00-05:00"
+        },
+        "sla_cumplido": true,
+        "comentarios": [
+            {
+                "id": "cmt0013",
+                "usuario_id": {
+                    "$oid": "675800000000000000000002"
+                },
+                "usuario_nombre": "Lucía Andrade",
+                "usuario_rol": "admin_tecnico",
+                "mensaje": "Seguimiento técnico registrado sobre el equipo ACT-DOC02-003.",
+                "fecha": {
+                    "$date": "2026-11-23T16:40:00-05:00"
+                }
+            }
+        ],
+        "historial_estados": [
+            {
+                "estado_anterior": null,
+                "estado_nuevo": "Abierto",
+                "usuario_id": {
+                    "$oid": "675800000000000000000005"
+                },
+                "usuario_nombre": "María Paredes",
+                "observacion": "Ticket registrado en el sistema.",
+                "fecha": {
+                    "$date": "2026-11-23T16:00:00-05:00"
+                }
+            }
+        ],
+        "updated_at": {
+            "$date": "2026-11-23T22:00:00-05:00"
+        }
+    },
+    {
+        "_id": {
+            "$oid": "6758000000000000000000d6"
+        },
+        "codigo_ticket": "TKT-2026-0014",
+        "titulo": "Mantenimiento preventivo y limpieza de filtro de aire",
+        "descripcion": "Alerta térmica preventiva en el proyector.",
+        "prioridad": "Alta",
+        "estado": "Cerrado",
+        "activo_id": {
+            "$oid": "67580000000000000000006a"
+        },
+        "activo_codigo": "ACT-PRO01-006",
+        "activo_nombre": "Proyector Epson PowerLite X49",
+        "solicitante_id": {
+            "$oid": "675800000000000000000005"
+        },
+        "solicitante_nombre": "María Paredes",
+        "solicitante_email": "docente@espeu.edu.ec",
+        "tecnico_id": {
+            "$oid": "675800000000000000000003"
+        },
+        "tecnico_nombre": "Javier Morales",
+        "sla_horas": 4,
+        "fecha_creacion": {
+            "$date": "2026-11-15T16:00:00-05:00"
+        },
+        "fecha_limite_sla": {
+            "$date": "2026-11-15T20:00:00-05:00"
+        },
+        "fecha_primera_atencion": {
+            "$date": "2026-11-15T16:25:00-05:00"
+        },
+        "fecha_resolucion": {
+            "$date": "2026-11-15T18:00:00-05:00"
+        },
+        "sla_cumplido": true,
+        "comentarios": [
+            {
+                "id": "cmt0014",
+                "usuario_id": {
+                    "$oid": "675800000000000000000003"
+                },
+                "usuario_nombre": "Javier Morales",
+                "usuario_rol": "admin_tecnico",
+                "mensaje": "Seguimiento técnico registrado sobre el equipo ACT-PRO01-006.",
+                "fecha": {
+                    "$date": "2026-11-15T16:40:00-05:00"
+                }
+            }
+        ],
+        "historial_estados": [
+            {
+                "estado_anterior": null,
+                "estado_nuevo": "Abierto",
+                "usuario_id": {
+                    "$oid": "675800000000000000000005"
+                },
+                "usuario_nombre": "María Paredes",
+                "observacion": "Ticket registrado en el sistema.",
+                "fecha": {
+                    "$date": "2026-11-15T16:00:00-05:00"
+                }
+            }
+        ],
+        "updated_at": {
+            "$date": "2026-11-15T18:00:00-05:00"
+        }
+    },
+    {
+        "_id": {
+            "$oid": "6758000000000000000000d7"
+        },
+        "codigo_ticket": "TKT-2026-0015",
+        "titulo": "Respaldo de configuración running-config del switch core",
+        "descripcion": "Respaldo programado previo a auditoría interna.",
+        "prioridad": "Baja",
+        "estado": "Cerrado",
+        "activo_id": {
+            "$oid": "67580000000000000000006c"
+        },
+        "activo_codigo": "ACT-SWI01-008",
+        "activo_nombre": "Switch Cisco Catalyst 2960-X 48P",
+        "solicitante_id": {
+            "$oid": "675800000000000000000001"
+        },
+        "solicitante_nombre": "Carlos Mendoza",
+        "solicitante_email": "admin.ti@espeu.edu.ec",
+        "tecnico_id": {
+            "$oid": "675800000000000000000001"
+        },
+        "tecnico_nombre": "Carlos Mendoza",
+        "sla_horas": 24,
+        "fecha_creacion": {
+            "$date": "2026-11-08T16:00:00-05:00"
+        },
+        "fecha_limite_sla": {
+            "$date": "2026-11-09T16:00:00-05:00"
+        },
+        "fecha_primera_atencion": {
+            "$date": "2026-11-08T16:25:00-05:00"
+        },
+        "fecha_resolucion": {
+            "$date": "2026-11-08T19:00:00-05:00"
+        },
+        "sla_cumplido": true,
+        "comentarios": [
+            {
+                "id": "cmt0015",
+                "usuario_id": {
+                    "$oid": "675800000000000000000001"
+                },
+                "usuario_nombre": "Carlos Mendoza",
+                "usuario_rol": "admin_tecnico",
+                "mensaje": "Seguimiento técnico registrado sobre el equipo ACT-SWI01-008.",
+                "fecha": {
+                    "$date": "2026-11-08T16:40:00-05:00"
+                }
+            }
+        ],
+        "historial_estados": [
+            {
+                "estado_anterior": null,
+                "estado_nuevo": "Abierto",
+                "usuario_id": {
+                    "$oid": "675800000000000000000001"
+                },
+                "usuario_nombre": "Carlos Mendoza",
+                "observacion": "Ticket registrado en el sistema.",
+                "fecha": {
+                    "$date": "2026-11-08T16:00:00-05:00"
+                }
+            }
+        ],
+        "updated_at": {
+            "$date": "2026-11-08T19:00:00-05:00"
+        }
+    },
+    {
+        "_id": {
+            "$oid": "6758000000000000000000d8"
+        },
+        "codigo_ticket": "TKT-2026-0016",
+        "titulo": "Ruido mecánico en ventilador de laptop HP ProBook",
+        "descripcion": "Ventilador CPU genera vibración excesiva.",
+        "prioridad": "Media",
+        "estado": "Cerrado",
+        "activo_id": {
+            "$oid": "675800000000000000000066"
+        },
+        "activo_codigo": "ACT-LAB01-002",
+        "activo_nombre": "Laptop HP ProBook 450 G9 #02",
+        "solicitante_id": {
+            "$oid": "675800000000000000000006"
+        },
+        "solicitante_nombre": "Mateo Villacís",
+        "solicitante_email": "estudiante@espeu.edu.ec",
+        "tecnico_id": {
+            "$oid": "675800000000000000000002"
+        },
+        "tecnico_nombre": "Lucía Andrade",
+        "sla_horas": 12,
+        "fecha_creacion": {
+            "$date": "2026-11-04T16:00:00-05:00"
+        },
+        "fecha_limite_sla": {
+            "$date": "2026-11-05T04:00:00-05:00"
+        },
+        "fecha_primera_atencion": {
+            "$date": "2026-11-04T16:25:00-05:00"
+        },
+        "fecha_resolucion": {
+            "$date": "2026-11-05T10:00:00-05:00"
+        },
+        "sla_cumplido": false,
+        "comentarios": [
+            {
+                "id": "cmt0016",
+                "usuario_id": {
+                    "$oid": "675800000000000000000002"
+                },
+                "usuario_nombre": "Lucía Andrade",
+                "usuario_rol": "admin_tecnico",
+                "mensaje": "Seguimiento técnico registrado sobre el equipo ACT-LAB01-002.",
+                "fecha": {
+                    "$date": "2026-11-04T16:40:00-05:00"
+                }
+            }
+        ],
+        "historial_estados": [
+            {
+                "estado_anterior": null,
+                "estado_nuevo": "Abierto",
+                "usuario_id": {
+                    "$oid": "675800000000000000000006"
+                },
+                "usuario_nombre": "Mateo Villacís",
+                "observacion": "Ticket registrado en el sistema.",
+                "fecha": {
+                    "$date": "2026-11-04T16:00:00-05:00"
+                }
+            }
+        ],
+        "updated_at": {
+            "$date": "2026-11-05T10:00:00-05:00"
+        }
+    },
+    {
+        "_id": {
+            "$oid": "6758000000000000000000d9"
+        },
+        "codigo_ticket": "TKT-2026-0017",
+        "titulo": "Configuración de escáner a carpeta de red SMB",
+        "descripcion": "Los documentos escaneados no se guardan en red.",
+        "prioridad": "Media",
+        "estado": "Resuelto",
+        "activo_id": {
+            "$oid": "675800000000000000000068"
+        },
+        "activo_codigo": "ACT-IMP01-004",
+        "activo_nombre": "Impresora Multifunción HP LaserJet Pro",
+        "solicitante_id": {
+            "$oid": "675800000000000000000005"
+        },
+        "solicitante_nombre": "María Paredes",
+        "solicitante_email": "docente@espeu.edu.ec",
+        "tecnico_id": {
+            "$oid": "675800000000000000000003"
+        },
+        "tecnico_nombre": "Javier Morales",
+        "sla_horas": 12,
+        "fecha_creacion": {
+            "$date": "2026-12-09T16:00:00-05:00"
+        },
+        "fecha_limite_sla": {
+            "$date": "2026-12-10T04:00:00-05:00"
+        },
+        "fecha_primera_atencion": {
+            "$date": "2026-12-09T16:25:00-05:00"
+        },
+        "fecha_resolucion": {
+            "$date": "2026-12-09T21:00:00-05:00"
+        },
+        "sla_cumplido": true,
+        "comentarios": [
+            {
+                "id": "cmt0017",
+                "usuario_id": {
+                    "$oid": "675800000000000000000003"
+                },
+                "usuario_nombre": "Javier Morales",
+                "usuario_rol": "admin_tecnico",
+                "mensaje": "Seguimiento técnico registrado sobre el equipo ACT-IMP01-004.",
+                "fecha": {
+                    "$date": "2026-12-09T16:40:00-05:00"
+                }
+            }
+        ],
+        "historial_estados": [
+            {
+                "estado_anterior": null,
+                "estado_nuevo": "Abierto",
+                "usuario_id": {
+                    "$oid": "675800000000000000000005"
+                },
+                "usuario_nombre": "María Paredes",
+                "observacion": "Ticket registrado en el sistema.",
+                "fecha": {
+                    "$date": "2026-12-09T16:00:00-05:00"
+                }
+            }
+        ],
+        "updated_at": {
+            "$date": "2026-12-09T21:00:00-05:00"
+        }
+    },
+    {
+        "_id": {
+            "$oid": "6758000000000000000000da"
+        },
+        "codigo_ticket": "TKT-2026-0018",
+        "titulo": "Instalación de cliente Git y VS Code en equipo #01",
+        "descripcion": "Preparación de entorno de desarrollo web.",
+        "prioridad": "Baja",
+        "estado": "Abierto",
+        "activo_id": {
+            "$oid": "675800000000000000000065"
+        },
+        "activo_codigo": "ACT-LAB01-001",
+        "activo_nombre": "Laptop Dell Latitude 5430 #01",
+        "solicitante_id": {
+            "$oid": "675800000000000000000006"
+        },
+        "solicitante_nombre": "Mateo Villacís",
+        "solicitante_email": "estudiante@espeu.edu.ec",
+        "tecnico_id": {
+            "$oid": "675800000000000000000002"
+        },
+        "tecnico_nombre": "Lucía Andrade",
+        "sla_horas": 24,
+        "fecha_creacion": {
+            "$date": "2026-12-10T14:00:00-05:00"
+        },
+        "fecha_limite_sla": {
+            "$date": "2026-12-11T14:00:00-05:00"
+        },
+        "fecha_primera_atencion": null,
+        "fecha_resolucion": null,
+        "sla_cumplido": null,
+        "comentarios": [
+            {
+                "id": "cmt0018",
+                "usuario_id": {
+                    "$oid": "675800000000000000000002"
+                },
+                "usuario_nombre": "Lucía Andrade",
+                "usuario_rol": "admin_tecnico",
+                "mensaje": "Seguimiento técnico registrado sobre el equipo ACT-LAB01-001.",
+                "fecha": {
+                    "$date": "2026-12-10T14:40:00-05:00"
+                }
+            }
+        ],
+        "historial_estados": [
+            {
+                "estado_anterior": null,
+                "estado_nuevo": "Abierto",
+                "usuario_id": {
+                    "$oid": "675800000000000000000006"
+                },
+                "usuario_nombre": "Mateo Villacís",
+                "observacion": "Ticket registrado en el sistema.",
+                "fecha": {
+                    "$date": "2026-12-10T14:00:00-05:00"
+                }
+            }
+        ],
+        "updated_at": {
+            "$date": "2026-12-10T16:00:00-05:00"
+        }
+    }
+]

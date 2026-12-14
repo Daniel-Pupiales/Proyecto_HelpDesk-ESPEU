@@ -1,0 +1,116 @@
+[
+    {
+        "_id": {
+            "$oid": "675800000000000000000001"
+        },
+        "nombre": "Carlos Mendoza",
+        "email": "admin.ti@espeu.edu.ec",
+        "password_hash": "$2y$10$749FMX96gn2tVwD/2F0bRuG02zWc/oD0cSCxgs9MefzgwEsDAdXe.",
+        "rol": "admin_tecnico",
+        "departamento": "Dirección de TI - Soporte Técnico",
+        "especialidad": "Infraestructura, Redes y Servidores",
+        "telefono": "0991001001",
+        "activo": true,
+        "created_at": {
+            "$date": "2026-12-10T16:00:00-05:00"
+        },
+        "updated_at": {
+            "$date": "2026-12-10T16:00:00-05:00"
+        }
+    },
+    {
+        "_id": {
+            "$oid": "675800000000000000000002"
+        },
+        "nombre": "Lucía Andrade",
+        "email": "lucia.tecnico@espeu.edu.ec",
+        "password_hash": "$2y$10$749FMX96gn2tVwD/2F0bRuG02zWc/oD0cSCxgs9MefzgwEsDAdXe.",
+        "rol": "admin_tecnico",
+        "departamento": "Soporte Técnico Campus Matriz",
+        "especialidad": "Laptops, Estaciones de Trabajo y SO",
+        "telefono": "0991001002",
+        "activo": true,
+        "created_at": {
+            "$date": "2026-12-10T16:00:00-05:00"
+        },
+        "updated_at": {
+            "$date": "2026-12-10T16:00:00-05:00"
+        }
+    },
+    {
+        "_id": {
+            "$oid": "675800000000000000000003"
+        },
+        "nombre": "Javier Morales",
+        "email": "javier.tecnico@espeu.edu.ec",
+        "password_hash": "$2y$10$749FMX96gn2tVwD/2F0bRuG02zWc/oD0cSCxgs9MefzgwEsDAdXe.",
+        "rol": "admin_tecnico",
+        "departamento": "Soporte Técnico Aulas y Labs",
+        "especialidad": "Proyectores, Impresoras y Periféricos",
+        "telefono": "0991001003",
+        "activo": true,
+        "created_at": {
+            "$date": "2026-12-10T16:00:00-05:00"
+        },
+        "updated_at": {
+            "$date": "2026-12-10T16:00:00-05:00"
+        }
+    },
+    {
+        "_id": {
+            "$oid": "675800000000000000000004"
+        },
+        "nombre": "Sofía Herrera",
+        "email": "sofia.inactivo@espeu.edu.ec",
+        "password_hash": "$2y$10$749FMX96gn2tVwD/2F0bRuG02zWc/oD0cSCxgs9MefzgwEsDAdXe.",
+        "rol": "admin_tecnico",
+        "departamento": "Soporte Técnico Campus Matriz",
+        "especialidad": "Soporte General (Inactiva)",
+        "telefono": "0991001004",
+        "activo": false,
+        "created_at": {
+            "$date": "2026-12-10T16:00:00-05:00"
+        },
+        "updated_at": {
+            "$date": "2026-12-10T16:00:00-05:00"
+        }
+    },
+    {
+        "_id": {
+            "$oid": "675800000000000000000005"
+        },
+        "nombre": "María Paredes",
+        "email": "docente@espeu.edu.ec",
+        "password_hash": "$2y$10$749FMX96gn2tVwD/2F0bRuG02zWc/oD0cSCxgs9MefzgwEsDAdXe.",
+        "rol": "usuario_final",
+        "departamento": "Departamento de Ciencias de la Computación",
+        "especialidad": "",
+        "telefono": "0992002001",
+        "activo": true,
+        "created_at": {
+            "$date": "2026-12-10T16:00:00-05:00"
+        },
+        "updated_at": {
+            "$date": "2026-12-10T16:00:00-05:00"
+        }
+    },
+    {
+        "_id": {
+            "$oid": "675800000000000000000006"
+        },
+        "nombre": "Mateo Villacís",
+        "email": "estudiante@espeu.edu.ec",
+        "password_hash": "$2y$10$749FMX96gn2tVwD/2F0bRuG02zWc/oD0cSCxgs9MefzgwEsDAdXe.",
+        "rol": "usuario_final",
+        "departamento": "Laboratorio de Redes y Electrónica",
+        "especialidad": "",
+        "telefono": "0992002002",
+        "activo": true,
+        "created_at": {
+            "$date": "2026-12-10T16:00:00-05:00"
+        },
+        "updated_at": {
+            "$date": "2026-12-10T16:00:00-05:00"
+        }
+    }
+]

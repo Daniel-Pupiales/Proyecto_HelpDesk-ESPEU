@@ -1,0 +1,254 @@
+[
+    {
+        "_id": {
+            "$oid": "675800000000000000000065"
+        },
+        "codigo": "ACT-LAB01-001",
+        "nombre": "Laptop Dell Latitude 5430 #01",
+        "categoria": "Laptops",
+        "marca": "Dell",
+        "modelo": "Latitude 5430",
+        "numero_serie": "DL5430-2026-001",
+        "ubicacion": "Laboratorio Cómputo A-101",
+        "estado": "Operativo",
+        "qr_contenido": "ACT-LAB01-001",
+        "qr_imagen_path": "storage/qr/ACT-LAB01-001.png",
+        "fecha_registro": {
+            "$date": "2026-11-10T16:00:00-05:00"
+        },
+        "updated_at": {
+            "$date": "2026-12-10T16:00:00-05:00"
+        }
+    },
+    {
+        "_id": {
+            "$oid": "675800000000000000000066"
+        },
+        "codigo": "ACT-LAB01-002",
+        "nombre": "Laptop HP ProBook 450 G9 #02",
+        "categoria": "Laptops",
+        "marca": "HP",
+        "modelo": "ProBook 450 G9",
+        "numero_serie": "HP450G9-2026-002",
+        "ubicacion": "Laboratorio Cómputo A-101",
+        "estado": "Con Falla",
+        "qr_contenido": "ACT-LAB01-002",
+        "qr_imagen_path": "storage/qr/ACT-LAB01-002.png",
+        "fecha_registro": {
+            "$date": "2026-11-11T16:00:00-05:00"
+        },
+        "updated_at": {
+            "$date": "2026-12-10T16:00:00-05:00"
+        }
+    },
+    {
+        "_id": {
+            "$oid": "675800000000000000000067"
+        },
+        "codigo": "ACT-DOC02-003",
+        "nombre": "Laptop Lenovo ThinkPad T14",
+        "categoria": "Laptops",
+        "marca": "Lenovo",
+        "modelo": "ThinkPad T14 Gen 3",
+        "numero_serie": "LNT14-2026-003",
+        "ubicacion": "Sala de Docentes Bloque B",
+        "estado": "Operativo",
+        "qr_contenido": "ACT-DOC02-003",
+        "qr_imagen_path": "storage/qr/ACT-DOC02-003.png",
+        "fecha_registro": {
+            "$date": "2026-11-12T16:00:00-05:00"
+        },
+        "updated_at": {
+            "$date": "2026-12-10T16:00:00-05:00"
+        }
+    },
+    {
+        "_id": {
+            "$oid": "675800000000000000000068"
+        },
+        "codigo": "ACT-IMP01-004",
+        "nombre": "Impresora Multifunción HP LaserJet Pro",
+        "categoria": "Impresoras",
+        "marca": "HP",
+        "modelo": "LaserJet Pro MFP M428fdw",
+        "numero_serie": "HPLJ428-2026-004",
+        "ubicacion": "Secretaría Académica Bloque A",
+        "estado": "En Mantenimiento",
+        "qr_contenido": "ACT-IMP01-004",
+        "qr_imagen_path": "storage/qr/ACT-IMP01-004.png",
+        "fecha_registro": {
+            "$date": "2026-11-13T16:00:00-05:00"
+        },
+        "updated_at": {
+            "$date": "2026-12-10T16:00:00-05:00"
+        }
+    },
+    {
+        "_id": {
+            "$oid": "675800000000000000000069"
+        },
+        "codigo": "ACT-IMP02-005",
+        "nombre": "Impresora Epson EcoTank L6270",
+        "categoria": "Impresoras",
+        "marca": "Epson",
+        "modelo": "EcoTank L6270",
+        "numero_serie": "EP6270-2026-005",
+        "ubicacion": "Coordinación TI Piso 2",
+        "estado": "Operativo",
+        "qr_contenido": "ACT-IMP02-005",
+        "qr_imagen_path": "storage/qr/ACT-IMP02-005.png",
+        "fecha_registro": {
+            "$date": "2026-11-14T16:00:00-05:00"
+        },
+        "updated_at": {
+            "$date": "2026-12-10T16:00:00-05:00"
+        }
+    },
+    {
+        "_id": {
+            "$oid": "67580000000000000000006a"
+        },
+        "codigo": "ACT-PRO01-006",
+        "nombre": "Proyector Epson PowerLite X49",
+        "categoria": "Proyectores",
+        "marca": "Epson",
+        "modelo": "PowerLite X49",
+        "numero_serie": "EPX49-2026-006",
+        "ubicacion": "Aula Magna B-201",
+        "estado": "Con Falla",
+        "qr_contenido": "ACT-PRO01-006",
+        "qr_imagen_path": "storage/qr/ACT-PRO01-006.png",
+        "fecha_registro": {
+            "$date": "2026-11-15T16:00:00-05:00"
+        },
+        "updated_at": {
+            "$date": "2026-12-10T16:00:00-05:00"
+        }
+    },
+    {
+        "_id": {
+            "$oid": "67580000000000000000006b"
+        },
+        "codigo": "ACT-PRO02-007",
+        "nombre": "Proyector BenQ MW560",
+        "categoria": "Proyectores",
+        "marca": "BenQ",
+        "modelo": "MW560",
+        "numero_serie": "BQ560-2026-007",
+        "ubicacion": "Aula Posgrado C-304",
+        "estado": "Operativo",
+        "qr_contenido": "ACT-PRO02-007",
+        "qr_imagen_path": "storage/qr/ACT-PRO02-007.png",
+        "fecha_registro": {
+            "$date": "2026-11-16T16:00:00-05:00"
+        },
+        "updated_at": {
+            "$date": "2026-12-10T16:00:00-05:00"
+        }
+    },
+    {
+        "_id": {
+            "$oid": "67580000000000000000006c"
+        },
+        "codigo": "ACT-SWI01-008",
+        "nombre": "Switch Cisco Catalyst 2960-X 48P",
+        "categoria": "Switches",
+        "marca": "Cisco",
+        "modelo": "Catalyst 2960-X",
+        "numero_serie": "CSC2960-2026-008",
+        "ubicacion": "Rack Principal DataCenter",
+        "estado": "Operativo",
+        "qr_contenido": "ACT-SWI01-008",
+        "qr_imagen_path": "storage/qr/ACT-SWI01-008.png",
+        "fecha_registro": {
+            "$date": "2026-11-17T16:00:00-05:00"
+        },
+        "updated_at": {
+            "$date": "2026-12-10T16:00:00-05:00"
+        }
+    },
+    {
+        "_id": {
+            "$oid": "67580000000000000000006d"
+        },
+        "codigo": "ACT-SWI02-009",
+        "nombre": "Switch Aruba Instant On 1930 24G",
+        "categoria": "Switches",
+        "marca": "HPE Aruba",
+        "modelo": "Instant On 1930",
+        "numero_serie": "AR1930-2026-009",
+        "ubicacion": "Rack Laboratorio Redes A-204",
+        "estado": "En Mantenimiento",
+        "qr_contenido": "ACT-SWI02-009",
+        "qr_imagen_path": "storage/qr/ACT-SWI02-009.png",
+        "fecha_registro": {
+            "$date": "2026-11-18T16:00:00-05:00"
+        },
+        "updated_at": {
+            "$date": "2026-12-10T16:00:00-05:00"
+        }
+    },
+    {
+        "_id": {
+            "$oid": "67580000000000000000006e"
+        },
+        "codigo": "ACT-OTR01-010",
+        "nombre": "UPS APC Smart-UPS 3000VA",
+        "categoria": "Otros dispositivos tecnológicos",
+        "marca": "APC",
+        "modelo": "SMT3000RM2U",
+        "numero_serie": "APC3000-2026-010",
+        "ubicacion": "Rack Principal DataCenter",
+        "estado": "Operativo",
+        "qr_contenido": "ACT-OTR01-010",
+        "qr_imagen_path": "storage/qr/ACT-OTR01-010.png",
+        "fecha_registro": {
+            "$date": "2026-11-19T16:00:00-05:00"
+        },
+        "updated_at": {
+            "$date": "2026-12-10T16:00:00-05:00"
+        }
+    },
+    {
+        "_id": {
+            "$oid": "67580000000000000000006f"
+        },
+        "codigo": "ACT-OTR02-011",
+        "nombre": "Punto de Acceso Ubiquiti UniFi U6 Pro",
+        "categoria": "Otros dispositivos tecnológicos",
+        "marca": "Ubiquiti",
+        "modelo": "UniFi U6 Pro",
+        "numero_serie": "UBU6P-2026-011",
+        "ubicacion": "Biblioteca Central Piso 1",
+        "estado": "Con Falla",
+        "qr_contenido": "ACT-OTR02-011",
+        "qr_imagen_path": "storage/qr/ACT-OTR02-011.png",
+        "fecha_registro": {
+            "$date": "2026-11-20T16:00:00-05:00"
+        },
+        "updated_at": {
+            "$date": "2026-12-10T16:00:00-05:00"
+        }
+    },
+    {
+        "_id": {
+            "$oid": "675800000000000000000070"
+        },
+        "codigo": "ACT-LAB02-012",
+        "nombre": "Laptop Asus ExpertBook B1",
+        "categoria": "Laptops",
+        "marca": "Asus",
+        "modelo": "ExpertBook B1502",
+        "numero_serie": "ASB1502-2026-012",
+        "ubicacion": "Laboratorio Software A-105",
+        "estado": "Operativo",
+        "qr_contenido": "ACT-LAB02-012",
+        "qr_imagen_path": "storage/qr/ACT-LAB02-012.png",
+        "fecha_registro": {
+            "$date": "2026-11-21T16:00:00-05:00"
+        },
+        "updated_at": {
+            "$date": "2026-12-10T16:00:00-05:00"
+        }
+    }
+]
