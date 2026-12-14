@@ -1,6 +1,6 @@
-# HelpDesk ESPEU — Avance
+# HelpDesk ESPEU — Avance Acumulado (Hasta Parte 06: Documentación y Pruebas)
 
-Documentación progresiva del proyecto **HelpDesk ESPEU**, cubriendo toda la arquitectura backend, vistas base y la lógica interactiva de los módulos avanzados (QR, SLA y Dashboard).
+Documentación progresiva del proyecto **HelpDesk ESPEU**, consolidando todas las fases de desarrollo desde la inicialización hasta la documentación final y pruebas del sistema.
 
 ---
 
@@ -17,11 +17,14 @@ Documentación progresiva del proyecto **HelpDesk ESPEU**, cubriendo toda la arq
 - Vistas PHP (`login.php`, `dashboard.php`, `tickets.php`, `activos.php`, `tecnicos.php`), estilos (`app.css`) y JS base (`api.js`, `layout.js`, `login.js`).
 
 ## 5. Módulos QR, SLA y Dashboard (`05_modulos_qr_sla_y_dashboard`)
-- **Vista del Escáner (`public/escaner.php`)**: Interfaz para lectura de QR por cámara (`html5-qrcode`) o búsqueda manual.
-- **Lógica de Módulos JS (`public/assets/js/`)**:
-  - `dashboard.js`: Gráficos dinámicos con `Chart.js` y KPIs.
-  - `tickets.js`: Gestión de tickets, semáforos SLA y descarga de actas PDF.
-  - `activos.js`: Administración de activos e impresión de códigos QR.
-  - `tecnicos.js`: Gestión de técnicos y asignación de incidencias.
-  - `escaner.js`: Lectura QR en tiempo real y creación rápida de tickets.
-- **Códigos QR Generados (`public/storage/qr/`)**: 12 imágenes PNG de activos iniciales (`ACT-*.png`).
+- Escáner QR (`escaner.php`), lógica JS de módulos (`dashboard.js`, `tickets.js`, `activos.js`, `tecnicos.js`, `escaner.js`) y 12 códigos QR en `public/storage/qr/`.
+
+## 6. Documentación y Pruebas (`06_documentacion_y_pruebas`)
+- **Documentación (`docs/`)**:
+  - `INFORME_COMPLETO_PROYECTO.docx`: Informe completo del proyecto.
+  - `CREDENCIALES_PRUEBA.md`: Credenciales de acceso por rol.
+  - `INSTALACION_QR_RED_LOCAL.md`: Guía de configuración en red local y HTTPS para cámara QR.
+  - `GUIA_GIT_VERSIONES.md`: Flujo de trabajo con Git.
+  - `postman_collection.json`: Colección de pruebas de la API REST.
+- **Pruebas (`tests/`)**:
+  - `verify_system.php`: Script de verificación integral del sistema.
