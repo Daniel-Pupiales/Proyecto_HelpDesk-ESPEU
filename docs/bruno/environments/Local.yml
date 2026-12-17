@@ -1,0 +1,14 @@
+name: Local
+variables:
+  - name: base_url
+    value: http://localhost/Espe/Proyecto_HelpDesk-ESPEU/public/api
+    secret: false
+  - name: activo_id
+    value: ""
+    secret: false
+  - name: ticket_id
+    value: ""
+    secret: false
+  - name: tecnico_id
+    value: ""
+    secret: false

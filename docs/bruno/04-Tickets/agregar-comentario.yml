@@ -1,0 +1,23 @@
+info:
+  name: Agregar Comentario Anidado
+  type: http
+  seq: 6
+
+http:
+  method: POST
+  url: "{{base_url}}/tickets/{{ticket_id}}/comentarios"
+  headers:
+    - name: Content-Type
+      value: application/json
+    - name: Accept
+      value: application/json
+  body:
+    type: json
+    data: |-
+      {
+        "mensaje": "Se valida operatividad junto al docente de laboratorio."
+      }
+
+settings:
+  encodeUrl: true
+  followRedirects: true

@@ -1,0 +1,24 @@
+info:
+  name: Listar Tickets
+  type: http
+  seq: 1
+
+http:
+  method: GET
+  url: "{{base_url}}/tickets"
+  headers:
+    - name: Accept
+      value: application/json
+
+runtime:
+  scripts:
+    - type: tests
+      code: |
+        const data = res.body && res.body.data;
+        if (data && Array.isArray(data.tickets) && data.tickets.length > 0) {
+          bru.setEnvVar("ticket_id", data.tickets[0].id);
+        }
+
+settings:
+  encodeUrl: true
+  followRedirects: true

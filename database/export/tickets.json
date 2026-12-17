@@ -1,48 +1,48 @@
 [
     {
         "_id": {
-            "$oid": "6758000000000000000000c9"
+            "$oid": "6b23548117f2451d250f5c74"
         },
         "codigo_ticket": "TKT-2026-0001",
         "titulo": "Caída intermitente de enlaces en puerto troncal",
-        "descripcion": "Los puertos 12 al 24 pierden conectividad cada 10 minutos.",
+        "descripcion": "Los puertos 12 al 24 pierden conectividad cada 10 minutos en el laboratorio de redes.",
         "prioridad": "Crítica",
         "estado": "Abierto",
         "activo_id": {
-            "$oid": "67580000000000000000006d"
+            "$oid": "6b23548117f2451d250f5c70"
         },
         "activo_codigo": "ACT-SWI02-009",
         "activo_nombre": "Switch Aruba Instant On 1930 24G",
         "solicitante_id": {
-            "$oid": "675800000000000000000006"
+            "$oid": "6b23548017f2451d250f5c67"
         },
-        "solicitante_nombre": "Mateo Villacís",
+        "solicitante_nombre": "Alpa Cino",
         "solicitante_email": "estudiante@espeu.edu.ec",
         "tecnico_id": {
-            "$oid": "675800000000000000000001"
+            "$oid": "6b23548017f2451d250f5c62"
         },
-        "tecnico_nombre": "Carlos Mendoza",
+        "tecnico_nombre": "Daniel Pupiales",
         "sla_horas": 2,
         "fecha_creacion": {
-            "$date": "2026-12-10T15:30:00-05:00"
+            "$date": "2026-12-17T02:48:24+00:00"
         },
         "fecha_limite_sla": {
-            "$date": "2026-12-10T17:30:00-05:00"
+            "$date": "2026-12-17T04:48:24+00:00"
         },
         "fecha_primera_atencion": null,
         "fecha_resolucion": null,
         "sla_cumplido": null,
         "comentarios": [
             {
-                "id": "cmt0001",
+                "id": "4c7db5fac69fd96a",
                 "usuario_id": {
-                    "$oid": "675800000000000000000001"
+                    "$oid": "6b23548017f2451d250f5c62"
                 },
-                "usuario_nombre": "Carlos Mendoza",
+                "usuario_nombre": "Daniel Pupiales",
                 "usuario_rol": "admin_tecnico",
-                "mensaje": "Seguimiento técnico registrado sobre el equipo ACT-SWI02-009.",
+                "mensaje": "Se revisa monitoreo SNMP inicial para aislar el bucle en capa 2.",
                 "fecha": {
-                    "$date": "2026-12-10T16:10:00-05:00"
+                    "$date": "2026-12-17T03:03:24+00:00"
                 }
             }
         ],
@@ -51,65 +51,77 @@
                 "estado_anterior": null,
                 "estado_nuevo": "Abierto",
                 "usuario_id": {
-                    "$oid": "675800000000000000000006"
+                    "$oid": "6b23548017f2451d250f5c67"
                 },
-                "usuario_nombre": "Mateo Villacís",
+                "usuario_nombre": "Alpa Cino",
                 "observacion": "Ticket registrado en el sistema.",
                 "fecha": {
-                    "$date": "2026-12-10T15:30:00-05:00"
+                    "$date": "2026-12-17T02:48:24+00:00"
+                }
+            },
+            {
+                "estado_anterior": "Abierto",
+                "estado_nuevo": "Abierto",
+                "usuario_id": {
+                    "$oid": "6b23548017f2451d250f5c62"
+                },
+                "usuario_nombre": "Daniel Pupiales",
+                "observacion": "Técnico asignado: Daniel Pupiales.",
+                "fecha": {
+                    "$date": "2026-12-17T02:58:24+00:00"
                 }
             }
         ],
         "updated_at": {
-            "$date": "2026-12-10T16:00:00-05:00"
+            "$date": "2026-12-17T03:18:24+00:00"
         }
     },
     {
         "_id": {
-            "$oid": "6758000000000000000000ca"
+            "$oid": "6b23548117f2451d250f5c75"
         },
         "codigo_ticket": "TKT-2026-0002",
         "titulo": "Proyector no detecta señal HDMI en Aula Magna",
-        "descripcion": "El proyector muestra pantalla azul sin señal HDMI.",
+        "descripcion": "Durante la clase magistral el proyector enciende pero muestra pantalla azul sin señal HDMI.",
         "prioridad": "Alta",
         "estado": "En Proceso",
         "activo_id": {
-            "$oid": "67580000000000000000006a"
+            "$oid": "6b23548117f2451d250f5c6d"
         },
         "activo_codigo": "ACT-PRO01-006",
         "activo_nombre": "Proyector Epson PowerLite X49",
         "solicitante_id": {
-            "$oid": "675800000000000000000005"
+            "$oid": "6b23548017f2451d250f5c66"
         },
-        "solicitante_nombre": "María Paredes",
+        "solicitante_nombre": "Darwin Arias",
         "solicitante_email": "docente@espeu.edu.ec",
         "tecnico_id": {
-            "$oid": "675800000000000000000003"
+            "$oid": "6b23548017f2451d250f5c64"
         },
-        "tecnico_nombre": "Javier Morales",
+        "tecnico_nombre": "Daniel Andres",
         "sla_horas": 4,
         "fecha_creacion": {
-            "$date": "2026-12-10T12:40:00-05:00"
+            "$date": "2026-12-16T23:58:24+00:00"
         },
         "fecha_limite_sla": {
-            "$date": "2026-12-10T16:40:00-05:00"
+            "$date": "2026-12-17T03:58:24+00:00"
         },
         "fecha_primera_atencion": {
-            "$date": "2026-12-10T13:05:00-05:00"
+            "$date": "2026-12-17T00:23:24+00:00"
         },
         "fecha_resolucion": null,
         "sla_cumplido": null,
         "comentarios": [
             {
-                "id": "cmt0002",
+                "id": "3b8d18ee6a74e948",
                 "usuario_id": {
-                    "$oid": "675800000000000000000003"
+                    "$oid": "6b23548017f2451d250f5c64"
                 },
-                "usuario_nombre": "Javier Morales",
+                "usuario_nombre": "Daniel Andres",
                 "usuario_rol": "admin_tecnico",
-                "mensaje": "Seguimiento técnico registrado sobre el equipo ACT-PRO01-006.",
+                "mensaje": "En sitio probando cableado HDMI y puerto VGA de respaldo.",
                 "fecha": {
-                    "$date": "2026-12-10T13:20:00-05:00"
+                    "$date": "2026-12-17T01:48:24+00:00"
                 }
             }
         ],
@@ -118,46 +130,70 @@
                 "estado_anterior": null,
                 "estado_nuevo": "Abierto",
                 "usuario_id": {
-                    "$oid": "675800000000000000000005"
+                    "$oid": "6b23548017f2451d250f5c66"
                 },
-                "usuario_nombre": "María Paredes",
+                "usuario_nombre": "Darwin Arias",
                 "observacion": "Ticket registrado en el sistema.",
                 "fecha": {
-                    "$date": "2026-12-10T12:40:00-05:00"
+                    "$date": "2026-12-16T23:58:24+00:00"
+                }
+            },
+            {
+                "estado_anterior": "Abierto",
+                "estado_nuevo": "Abierto",
+                "usuario_id": {
+                    "$oid": "6b23548017f2451d250f5c62"
+                },
+                "usuario_nombre": "Daniel Pupiales",
+                "observacion": "Técnico asignado: Daniel Andres.",
+                "fecha": {
+                    "$date": "2026-12-17T00:08:24+00:00"
+                }
+            },
+            {
+                "estado_anterior": "Abierto",
+                "estado_nuevo": "En Proceso",
+                "usuario_id": {
+                    "$oid": "6b23548017f2451d250f5c64"
+                },
+                "usuario_nombre": "Daniel Andres",
+                "observacion": "Inicio de diagnóstico y atención técnica.",
+                "fecha": {
+                    "$date": "2026-12-17T00:23:24+00:00"
                 }
             }
         ],
         "updated_at": {
-            "$date": "2026-12-10T16:00:00-05:00"
+            "$date": "2026-12-17T03:18:24+00:00"
         }
     },
     {
         "_id": {
-            "$oid": "6758000000000000000000cb"
+            "$oid": "6b23548117f2451d250f5c76"
         },
         "codigo_ticket": "TKT-2026-0003",
         "titulo": "Access Point biblioteca sin emisión SSID institucional",
-        "descripcion": "Pérdida total de Wi-Fi en el ala norte de la biblioteca.",
+        "descripcion": "Estudiantes reportan pérdida total de Wi-Fi en el ala norte de la biblioteca.",
         "prioridad": "Crítica",
         "estado": "Abierto",
         "activo_id": {
-            "$oid": "67580000000000000000006f"
+            "$oid": "6b23548117f2451d250f5c72"
         },
         "activo_codigo": "ACT-OTR02-011",
         "activo_nombre": "Punto de Acceso Ubiquiti UniFi U6 Pro",
         "solicitante_id": {
-            "$oid": "675800000000000000000006"
+            "$oid": "6b23548017f2451d250f5c67"
         },
-        "solicitante_nombre": "Mateo Villacís",
+        "solicitante_nombre": "Alpa Cino",
         "solicitante_email": "estudiante@espeu.edu.ec",
         "tecnico_id": null,
         "tecnico_nombre": null,
         "sla_horas": 2,
         "fecha_creacion": {
-            "$date": "2026-12-10T13:00:00-05:00"
+            "$date": "2026-12-17T00:18:24+00:00"
         },
         "fecha_limite_sla": {
-            "$date": "2026-12-10T15:00:00-05:00"
+            "$date": "2026-12-17T02:18:24+00:00"
         },
         "fecha_primera_atencion": null,
         "fecha_resolucion": null,
@@ -168,65 +204,65 @@
                 "estado_anterior": null,
                 "estado_nuevo": "Abierto",
                 "usuario_id": {
-                    "$oid": "675800000000000000000006"
+                    "$oid": "6b23548017f2451d250f5c67"
                 },
-                "usuario_nombre": "Mateo Villacís",
+                "usuario_nombre": "Alpa Cino",
                 "observacion": "Ticket registrado en el sistema.",
                 "fecha": {
-                    "$date": "2026-12-10T13:00:00-05:00"
+                    "$date": "2026-12-17T00:18:24+00:00"
                 }
             }
         ],
         "updated_at": {
-            "$date": "2026-12-10T16:00:00-05:00"
+            "$date": "2026-12-17T03:18:24+00:00"
         }
     },
     {
         "_id": {
-            "$oid": "6758000000000000000000cc"
+            "$oid": "6b23548117f2451d250f5c77"
         },
         "codigo_ticket": "TKT-2026-0004",
         "titulo": "Atasco recurrente en bandeja de impresión Dúplex",
-        "descripcion": "La impresora detiene la impresión en modo doble cara.",
+        "descripcion": "La impresora de Secretaría detiene la impresión al girar la hoja en modo doble cara.",
         "prioridad": "Media",
         "estado": "En Proceso",
         "activo_id": {
-            "$oid": "675800000000000000000068"
+            "$oid": "6b23548117f2451d250f5c6b"
         },
         "activo_codigo": "ACT-IMP01-004",
         "activo_nombre": "Impresora Multifunción HP LaserJet Pro",
         "solicitante_id": {
-            "$oid": "675800000000000000000005"
+            "$oid": "6b23548017f2451d250f5c66"
         },
-        "solicitante_nombre": "María Paredes",
+        "solicitante_nombre": "Darwin Arias",
         "solicitante_email": "docente@espeu.edu.ec",
         "tecnico_id": {
-            "$oid": "675800000000000000000003"
+            "$oid": "6b23548017f2451d250f5c64"
         },
-        "tecnico_nombre": "Javier Morales",
+        "tecnico_nombre": "Daniel Andres",
         "sla_horas": 12,
         "fecha_creacion": {
-            "$date": "2026-12-10T14:00:00-05:00"
+            "$date": "2026-12-17T01:18:24+00:00"
         },
         "fecha_limite_sla": {
-            "$date": "2026-12-11T02:00:00-05:00"
+            "$date": "2026-12-17T13:18:24+00:00"
         },
         "fecha_primera_atencion": {
-            "$date": "2026-12-10T14:25:00-05:00"
+            "$date": "2026-12-17T01:43:24+00:00"
         },
         "fecha_resolucion": null,
         "sla_cumplido": null,
         "comentarios": [
             {
-                "id": "cmt0004",
+                "id": "973c608e529c428d",
                 "usuario_id": {
-                    "$oid": "675800000000000000000003"
+                    "$oid": "6b23548017f2451d250f5c64"
                 },
-                "usuario_nombre": "Javier Morales",
+                "usuario_nombre": "Daniel Andres",
                 "usuario_rol": "admin_tecnico",
-                "mensaje": "Seguimiento técnico registrado sobre el equipo ACT-IMP01-004.",
+                "mensaje": "Se realiza limpieza de rodillos de alimentación y revisión de fusor.",
                 "fecha": {
-                    "$date": "2026-12-10T14:40:00-05:00"
+                    "$date": "2026-12-17T02:18:24+00:00"
                 }
             }
         ],
@@ -235,65 +271,89 @@
                 "estado_anterior": null,
                 "estado_nuevo": "Abierto",
                 "usuario_id": {
-                    "$oid": "675800000000000000000005"
+                    "$oid": "6b23548017f2451d250f5c66"
                 },
-                "usuario_nombre": "María Paredes",
+                "usuario_nombre": "Darwin Arias",
                 "observacion": "Ticket registrado en el sistema.",
                 "fecha": {
-                    "$date": "2026-12-10T14:00:00-05:00"
+                    "$date": "2026-12-17T01:18:24+00:00"
+                }
+            },
+            {
+                "estado_anterior": "Abierto",
+                "estado_nuevo": "Abierto",
+                "usuario_id": {
+                    "$oid": "6b23548017f2451d250f5c62"
+                },
+                "usuario_nombre": "Daniel Pupiales",
+                "observacion": "Técnico asignado: Daniel Andres.",
+                "fecha": {
+                    "$date": "2026-12-17T01:28:24+00:00"
+                }
+            },
+            {
+                "estado_anterior": "Abierto",
+                "estado_nuevo": "En Proceso",
+                "usuario_id": {
+                    "$oid": "6b23548017f2451d250f5c64"
+                },
+                "usuario_nombre": "Daniel Andres",
+                "observacion": "Inicio de diagnóstico y atención técnica.",
+                "fecha": {
+                    "$date": "2026-12-17T01:43:24+00:00"
                 }
             }
         ],
         "updated_at": {
-            "$date": "2026-12-10T16:00:00-05:00"
+            "$date": "2026-12-17T03:18:24+00:00"
         }
     },
     {
         "_id": {
-            "$oid": "6758000000000000000000cd"
+            "$oid": "6b23548117f2451d250f5c78"
         },
         "codigo_ticket": "TKT-2026-0005",
         "titulo": "Actualización de compiladores y Docker en estación de lab",
-        "descripcion": "Actualizar JDK 21 y herramientas de virtualización.",
+        "descripcion": "Se requiere actualizar JDK 21 y herramientas de virtualización para prácticas.",
         "prioridad": "Baja",
         "estado": "En Proceso",
         "activo_id": {
-            "$oid": "675800000000000000000065"
+            "$oid": "6b23548017f2451d250f5c68"
         },
         "activo_codigo": "ACT-LAB01-001",
         "activo_nombre": "Laptop Dell Latitude 5430 #01",
         "solicitante_id": {
-            "$oid": "675800000000000000000005"
+            "$oid": "6b23548017f2451d250f5c66"
         },
-        "solicitante_nombre": "María Paredes",
+        "solicitante_nombre": "Darwin Arias",
         "solicitante_email": "docente@espeu.edu.ec",
         "tecnico_id": {
-            "$oid": "675800000000000000000002"
+            "$oid": "6b23548017f2451d250f5c63"
         },
-        "tecnico_nombre": "Lucía Andrade",
+        "tecnico_nombre": "Jackeline Rodriguez",
         "sla_horas": 24,
         "fecha_creacion": {
-            "$date": "2026-12-09T20:00:00-05:00"
+            "$date": "2026-12-16T07:18:24+00:00"
         },
         "fecha_limite_sla": {
-            "$date": "2026-12-10T20:00:00-05:00"
+            "$date": "2026-12-17T07:18:24+00:00"
         },
         "fecha_primera_atencion": {
-            "$date": "2026-12-09T20:25:00-05:00"
+            "$date": "2026-12-16T07:43:24+00:00"
         },
         "fecha_resolucion": null,
         "sla_cumplido": null,
         "comentarios": [
             {
-                "id": "cmt0005",
+                "id": "84aef28763df4337",
                 "usuario_id": {
-                    "$oid": "675800000000000000000002"
+                    "$oid": "6b23548017f2451d250f5c63"
                 },
-                "usuario_nombre": "Lucía Andrade",
+                "usuario_nombre": "Jackeline Rodriguez",
                 "usuario_rol": "admin_tecnico",
-                "mensaje": "Seguimiento técnico registrado sobre el equipo ACT-LAB01-001.",
+                "mensaje": "Descargando paquetes aprobados en imagen institucional.",
                 "fecha": {
-                    "$date": "2026-12-09T20:40:00-05:00"
+                    "$date": "2026-12-16T23:18:24+00:00"
                 }
             }
         ],
@@ -302,132 +362,167 @@
                 "estado_anterior": null,
                 "estado_nuevo": "Abierto",
                 "usuario_id": {
-                    "$oid": "675800000000000000000005"
+                    "$oid": "6b23548017f2451d250f5c66"
                 },
-                "usuario_nombre": "María Paredes",
+                "usuario_nombre": "Darwin Arias",
                 "observacion": "Ticket registrado en el sistema.",
                 "fecha": {
-                    "$date": "2026-12-09T20:00:00-05:00"
+                    "$date": "2026-12-16T07:18:24+00:00"
+                }
+            },
+            {
+                "estado_anterior": "Abierto",
+                "estado_nuevo": "Abierto",
+                "usuario_id": {
+                    "$oid": "6b23548017f2451d250f5c62"
+                },
+                "usuario_nombre": "Daniel Pupiales",
+                "observacion": "Técnico asignado: Jackeline Rodriguez.",
+                "fecha": {
+                    "$date": "2026-12-16T07:28:24+00:00"
+                }
+            },
+            {
+                "estado_anterior": "Abierto",
+                "estado_nuevo": "En Proceso",
+                "usuario_id": {
+                    "$oid": "6b23548017f2451d250f5c63"
+                },
+                "usuario_nombre": "Jackeline Rodriguez",
+                "observacion": "Inicio de diagnóstico y atención técnica.",
+                "fecha": {
+                    "$date": "2026-12-16T07:43:24+00:00"
                 }
             }
         ],
         "updated_at": {
-            "$date": "2026-12-10T16:00:00-05:00"
+            "$date": "2026-12-17T03:18:24+00:00"
         }
     },
     {
         "_id": {
-            "$oid": "6758000000000000000000ce"
+            "$oid": "6b23548117f2451d250f5c79"
         },
         "codigo_ticket": "TKT-2026-0006",
         "titulo": "Pantalla parpadea al mover la bisagra de la laptop",
-        "descripcion": "Posible falso contacto en cable flex de video.",
+        "descripcion": "Posible falso contacto en cable flex de video al abrir la tapa.",
         "prioridad": "Media",
         "estado": "Abierto",
         "activo_id": {
-            "$oid": "675800000000000000000066"
+            "$oid": "6b23548117f2451d250f5c69"
         },
         "activo_codigo": "ACT-LAB01-002",
         "activo_nombre": "Laptop HP ProBook 450 G9 #02",
         "solicitante_id": {
-            "$oid": "675800000000000000000006"
+            "$oid": "6b23548017f2451d250f5c67"
         },
-        "solicitante_nombre": "Mateo Villacís",
+        "solicitante_nombre": "Alpa Cino",
         "solicitante_email": "estudiante@espeu.edu.ec",
         "tecnico_id": {
-            "$oid": "675800000000000000000002"
+            "$oid": "6b23548017f2451d250f5c63"
         },
-        "tecnico_nombre": "Lucía Andrade",
+        "tecnico_nombre": "Jackeline Rodriguez",
         "sla_horas": 12,
         "fecha_creacion": {
-            "$date": "2026-12-10T00:00:00-05:00"
+            "$date": "2026-12-16T11:18:24+00:00"
         },
         "fecha_limite_sla": {
-            "$date": "2026-12-10T12:00:00-05:00"
+            "$date": "2026-12-16T23:18:24+00:00"
         },
         "fecha_primera_atencion": null,
         "fecha_resolucion": null,
         "sla_cumplido": null,
-        "comentarios": [
-            {
-                "id": "cmt0006",
-                "usuario_id": {
-                    "$oid": "675800000000000000000002"
-                },
-                "usuario_nombre": "Lucía Andrade",
-                "usuario_rol": "admin_tecnico",
-                "mensaje": "Seguimiento técnico registrado sobre el equipo ACT-LAB01-002.",
-                "fecha": {
-                    "$date": "2026-12-10T00:40:00-05:00"
-                }
-            }
-        ],
+        "comentarios": [],
         "historial_estados": [
             {
                 "estado_anterior": null,
                 "estado_nuevo": "Abierto",
                 "usuario_id": {
-                    "$oid": "675800000000000000000006"
+                    "$oid": "6b23548017f2451d250f5c67"
                 },
-                "usuario_nombre": "Mateo Villacís",
+                "usuario_nombre": "Alpa Cino",
                 "observacion": "Ticket registrado en el sistema.",
                 "fecha": {
-                    "$date": "2026-12-10T00:00:00-05:00"
+                    "$date": "2026-12-16T11:18:24+00:00"
+                }
+            },
+            {
+                "estado_anterior": "Abierto",
+                "estado_nuevo": "Abierto",
+                "usuario_id": {
+                    "$oid": "6b23548017f2451d250f5c62"
+                },
+                "usuario_nombre": "Daniel Pupiales",
+                "observacion": "Técnico asignado: Jackeline Rodriguez.",
+                "fecha": {
+                    "$date": "2026-12-16T11:28:24+00:00"
                 }
             }
         ],
         "updated_at": {
-            "$date": "2026-12-10T16:00:00-05:00"
+            "$date": "2026-12-17T03:18:24+00:00"
         }
     },
     {
         "_id": {
-            "$oid": "6758000000000000000000cf"
+            "$oid": "6b23548117f2451d250f5c7a"
         },
         "codigo_ticket": "TKT-2026-0007",
         "titulo": "Error de controlador de red Ethernet tras actualización",
-        "descripcion": "El equipo perdió conectividad cableada.",
+        "descripcion": "El equipo perdió conectividad cableada luego del reinicio automático.",
         "prioridad": "Alta",
         "estado": "Resuelto",
         "activo_id": {
-            "$oid": "675800000000000000000067"
+            "$oid": "6b23548117f2451d250f5c6a"
         },
         "activo_codigo": "ACT-DOC02-003",
         "activo_nombre": "Laptop Lenovo ThinkPad T14",
         "solicitante_id": {
-            "$oid": "675800000000000000000005"
+            "$oid": "6b23548017f2451d250f5c66"
         },
-        "solicitante_nombre": "María Paredes",
+        "solicitante_nombre": "Darwin Arias",
         "solicitante_email": "docente@espeu.edu.ec",
         "tecnico_id": {
-            "$oid": "675800000000000000000002"
+            "$oid": "6b23548017f2451d250f5c63"
         },
-        "tecnico_nombre": "Lucía Andrade",
+        "tecnico_nombre": "Jackeline Rodriguez",
         "sla_horas": 4,
         "fecha_creacion": {
-            "$date": "2026-12-08T16:00:00-05:00"
+            "$date": "2026-12-15T03:18:24+00:00"
         },
         "fecha_limite_sla": {
-            "$date": "2026-12-08T20:00:00-05:00"
+            "$date": "2026-12-15T07:18:24+00:00"
         },
         "fecha_primera_atencion": {
-            "$date": "2026-12-08T16:25:00-05:00"
+            "$date": "2026-12-15T03:43:24+00:00"
         },
         "fecha_resolucion": {
-            "$date": "2026-12-08T18:00:00-05:00"
+            "$date": "2026-12-15T05:18:24+00:00"
         },
         "sla_cumplido": true,
         "comentarios": [
             {
-                "id": "cmt0007",
+                "id": "55f7ecd3fd9a3a24",
                 "usuario_id": {
-                    "$oid": "675800000000000000000002"
+                    "$oid": "6b23548017f2451d250f5c63"
                 },
-                "usuario_nombre": "Lucía Andrade",
+                "usuario_nombre": "Jackeline Rodriguez",
                 "usuario_rol": "admin_tecnico",
-                "mensaje": "Seguimiento técnico registrado sobre el equipo ACT-DOC02-003.",
+                "mensaje": "Se reinstaló el driver Intel Ethernet v28.2 y se validó navegación.",
                 "fecha": {
-                    "$date": "2026-12-08T16:40:00-05:00"
+                    "$date": "2026-12-15T04:48:24+00:00"
+                }
+            },
+            {
+                "id": "e1b5fd2b4538a82a",
+                "usuario_id": {
+                    "$oid": "6b23548017f2451d250f5c66"
+                },
+                "usuario_nombre": "Darwin Arias",
+                "usuario_rol": "usuario_final",
+                "mensaje": "Confirmado, ya tengo acceso al aula virtual.",
+                "fecha": {
+                    "$date": "2026-12-15T05:08:24+00:00"
                 }
             }
         ],
@@ -436,67 +531,103 @@
                 "estado_anterior": null,
                 "estado_nuevo": "Abierto",
                 "usuario_id": {
-                    "$oid": "675800000000000000000005"
+                    "$oid": "6b23548017f2451d250f5c66"
                 },
-                "usuario_nombre": "María Paredes",
+                "usuario_nombre": "Darwin Arias",
                 "observacion": "Ticket registrado en el sistema.",
                 "fecha": {
-                    "$date": "2026-12-08T16:00:00-05:00"
+                    "$date": "2026-12-15T03:18:24+00:00"
+                }
+            },
+            {
+                "estado_anterior": "Abierto",
+                "estado_nuevo": "Abierto",
+                "usuario_id": {
+                    "$oid": "6b23548017f2451d250f5c62"
+                },
+                "usuario_nombre": "Daniel Pupiales",
+                "observacion": "Técnico asignado: Jackeline Rodriguez.",
+                "fecha": {
+                    "$date": "2026-12-15T03:28:24+00:00"
+                }
+            },
+            {
+                "estado_anterior": "Abierto",
+                "estado_nuevo": "En Proceso",
+                "usuario_id": {
+                    "$oid": "6b23548017f2451d250f5c63"
+                },
+                "usuario_nombre": "Jackeline Rodriguez",
+                "observacion": "Inicio de diagnóstico y atención técnica.",
+                "fecha": {
+                    "$date": "2026-12-15T03:43:24+00:00"
+                }
+            },
+            {
+                "estado_anterior": "En Proceso",
+                "estado_nuevo": "Resuelto",
+                "usuario_id": {
+                    "$oid": "6b23548017f2451d250f5c63"
+                },
+                "usuario_nombre": "Jackeline Rodriguez",
+                "observacion": "Incidencia solucionada y verificada.",
+                "fecha": {
+                    "$date": "2026-12-15T05:18:24+00:00"
                 }
             }
         ],
         "updated_at": {
-            "$date": "2026-12-08T18:00:00-05:00"
+            "$date": "2026-12-15T05:18:24+00:00"
         }
     },
     {
         "_id": {
-            "$oid": "6758000000000000000000d0"
+            "$oid": "6b23548117f2451d250f5c7b"
         },
         "codigo_ticket": "TKT-2026-0008",
         "titulo": "Alerta de sobrecarga en UPS del rack principal",
-        "descripcion": "Advertencia de batería baja tras corte eléctrico.",
+        "descripcion": "El panel frontal del UPS mostró advertencia de batería baja tras corte eléctrico.",
         "prioridad": "Crítica",
         "estado": "Cerrado",
         "activo_id": {
-            "$oid": "67580000000000000000006e"
+            "$oid": "6b23548117f2451d250f5c71"
         },
         "activo_codigo": "ACT-OTR01-010",
         "activo_nombre": "UPS APC Smart-UPS 3000VA",
         "solicitante_id": {
-            "$oid": "675800000000000000000006"
+            "$oid": "6b23548017f2451d250f5c67"
         },
-        "solicitante_nombre": "Mateo Villacís",
+        "solicitante_nombre": "Alpa Cino",
         "solicitante_email": "estudiante@espeu.edu.ec",
         "tecnico_id": {
-            "$oid": "675800000000000000000001"
+            "$oid": "6b23548017f2451d250f5c62"
         },
-        "tecnico_nombre": "Carlos Mendoza",
+        "tecnico_nombre": "Daniel Pupiales",
         "sla_horas": 2,
         "fecha_creacion": {
-            "$date": "2026-12-07T16:00:00-05:00"
+            "$date": "2026-12-14T03:18:24+00:00"
         },
         "fecha_limite_sla": {
-            "$date": "2026-12-07T18:00:00-05:00"
+            "$date": "2026-12-14T05:18:24+00:00"
         },
         "fecha_primera_atencion": {
-            "$date": "2026-12-07T16:25:00-05:00"
+            "$date": "2026-12-14T03:43:24+00:00"
         },
         "fecha_resolucion": {
-            "$date": "2026-12-07T17:20:00-05:00"
+            "$date": "2026-12-14T04:38:24+00:00"
         },
         "sla_cumplido": true,
         "comentarios": [
             {
-                "id": "cmt0008",
+                "id": "cc8dd5327efcb77a",
                 "usuario_id": {
-                    "$oid": "675800000000000000000001"
+                    "$oid": "6b23548017f2451d250f5c62"
                 },
-                "usuario_nombre": "Carlos Mendoza",
+                "usuario_nombre": "Daniel Pupiales",
                 "usuario_rol": "admin_tecnico",
-                "mensaje": "Seguimiento técnico registrado sobre el equipo ACT-OTR01-010.",
+                "mensaje": "Se recalibró banco de baterías y se verificó autonomía al 98%.",
                 "fecha": {
-                    "$date": "2026-12-07T16:40:00-05:00"
+                    "$date": "2026-12-14T04:28:24+00:00"
                 }
             }
         ],
@@ -505,67 +636,115 @@
                 "estado_anterior": null,
                 "estado_nuevo": "Abierto",
                 "usuario_id": {
-                    "$oid": "675800000000000000000006"
+                    "$oid": "6b23548017f2451d250f5c67"
                 },
-                "usuario_nombre": "Mateo Villacís",
+                "usuario_nombre": "Alpa Cino",
                 "observacion": "Ticket registrado en el sistema.",
                 "fecha": {
-                    "$date": "2026-12-07T16:00:00-05:00"
+                    "$date": "2026-12-14T03:18:24+00:00"
+                }
+            },
+            {
+                "estado_anterior": "Abierto",
+                "estado_nuevo": "Abierto",
+                "usuario_id": {
+                    "$oid": "6b23548017f2451d250f5c62"
+                },
+                "usuario_nombre": "Daniel Pupiales",
+                "observacion": "Técnico asignado: Daniel Pupiales.",
+                "fecha": {
+                    "$date": "2026-12-14T03:28:24+00:00"
+                }
+            },
+            {
+                "estado_anterior": "Abierto",
+                "estado_nuevo": "En Proceso",
+                "usuario_id": {
+                    "$oid": "6b23548017f2451d250f5c62"
+                },
+                "usuario_nombre": "Daniel Pupiales",
+                "observacion": "Inicio de diagnóstico y atención técnica.",
+                "fecha": {
+                    "$date": "2026-12-14T03:43:24+00:00"
+                }
+            },
+            {
+                "estado_anterior": "En Proceso",
+                "estado_nuevo": "Resuelto",
+                "usuario_id": {
+                    "$oid": "6b23548017f2451d250f5c62"
+                },
+                "usuario_nombre": "Daniel Pupiales",
+                "observacion": "Incidencia solucionada y verificada.",
+                "fecha": {
+                    "$date": "2026-12-14T04:38:24+00:00"
+                }
+            },
+            {
+                "estado_anterior": "Resuelto",
+                "estado_nuevo": "Cerrado",
+                "usuario_id": {
+                    "$oid": "6b23548017f2451d250f5c62"
+                },
+                "usuario_nombre": "Daniel Pupiales",
+                "observacion": "Cierre administrativo y generación de acta disponible.",
+                "fecha": {
+                    "$date": "2026-12-14T04:53:24+00:00"
                 }
             }
         ],
         "updated_at": {
-            "$date": "2026-12-07T17:20:00-05:00"
+            "$date": "2026-12-14T04:38:24+00:00"
         }
     },
     {
         "_id": {
-            "$oid": "6758000000000000000000d1"
+            "$oid": "6b23548117f2451d250f5c7c"
         },
         "codigo_ticket": "TKT-2026-0009",
         "titulo": "Cabezal de impresión obstruido en color magenta",
-        "descripcion": "Los reportes impresos salen con líneas horizontales.",
+        "descripcion": "Los reportes impresos salen con líneas horizontales y color alterado.",
         "prioridad": "Media",
         "estado": "Cerrado",
         "activo_id": {
-            "$oid": "675800000000000000000069"
+            "$oid": "6b23548117f2451d250f5c6c"
         },
         "activo_codigo": "ACT-IMP02-005",
         "activo_nombre": "Impresora Epson EcoTank L6270",
         "solicitante_id": {
-            "$oid": "675800000000000000000005"
+            "$oid": "6b23548017f2451d250f5c66"
         },
-        "solicitante_nombre": "María Paredes",
+        "solicitante_nombre": "Darwin Arias",
         "solicitante_email": "docente@espeu.edu.ec",
         "tecnico_id": {
-            "$oid": "675800000000000000000003"
+            "$oid": "6b23548017f2451d250f5c64"
         },
-        "tecnico_nombre": "Javier Morales",
+        "tecnico_nombre": "Daniel Andres",
         "sla_horas": 12,
         "fecha_creacion": {
-            "$date": "2026-12-02T16:00:00-05:00"
+            "$date": "2026-12-09T03:18:24+00:00"
         },
         "fecha_limite_sla": {
-            "$date": "2026-12-03T04:00:00-05:00"
+            "$date": "2026-12-09T15:18:24+00:00"
         },
         "fecha_primera_atencion": {
-            "$date": "2026-12-02T16:25:00-05:00"
+            "$date": "2026-12-09T03:43:24+00:00"
         },
         "fecha_resolucion": {
-            "$date": "2026-12-03T07:00:00-05:00"
+            "$date": "2026-12-09T18:18:24+00:00"
         },
         "sla_cumplido": false,
         "comentarios": [
             {
-                "id": "cmt0009",
+                "id": "4eb385fb38b4d7b5",
                 "usuario_id": {
-                    "$oid": "675800000000000000000003"
+                    "$oid": "6b23548017f2451d250f5c64"
                 },
-                "usuario_nombre": "Javier Morales",
+                "usuario_nombre": "Daniel Andres",
                 "usuario_rol": "admin_tecnico",
-                "mensaje": "Seguimiento técnico registrado sobre el equipo ACT-IMP02-005.",
+                "mensaje": "Limpieza profunda de inyectores completada tras reposición de tinta.",
                 "fecha": {
-                    "$date": "2026-12-02T16:40:00-05:00"
+                    "$date": "2026-12-09T17:18:24+00:00"
                 }
             }
         ],
@@ -574,67 +753,115 @@
                 "estado_anterior": null,
                 "estado_nuevo": "Abierto",
                 "usuario_id": {
-                    "$oid": "675800000000000000000005"
+                    "$oid": "6b23548017f2451d250f5c66"
                 },
-                "usuario_nombre": "María Paredes",
+                "usuario_nombre": "Darwin Arias",
                 "observacion": "Ticket registrado en el sistema.",
                 "fecha": {
-                    "$date": "2026-12-02T16:00:00-05:00"
+                    "$date": "2026-12-09T03:18:24+00:00"
+                }
+            },
+            {
+                "estado_anterior": "Abierto",
+                "estado_nuevo": "Abierto",
+                "usuario_id": {
+                    "$oid": "6b23548017f2451d250f5c62"
+                },
+                "usuario_nombre": "Daniel Pupiales",
+                "observacion": "Técnico asignado: Daniel Andres.",
+                "fecha": {
+                    "$date": "2026-12-09T03:28:24+00:00"
+                }
+            },
+            {
+                "estado_anterior": "Abierto",
+                "estado_nuevo": "En Proceso",
+                "usuario_id": {
+                    "$oid": "6b23548017f2451d250f5c64"
+                },
+                "usuario_nombre": "Daniel Andres",
+                "observacion": "Inicio de diagnóstico y atención técnica.",
+                "fecha": {
+                    "$date": "2026-12-09T03:43:24+00:00"
+                }
+            },
+            {
+                "estado_anterior": "En Proceso",
+                "estado_nuevo": "Resuelto",
+                "usuario_id": {
+                    "$oid": "6b23548017f2451d250f5c64"
+                },
+                "usuario_nombre": "Daniel Andres",
+                "observacion": "Incidencia solucionada y verificada.",
+                "fecha": {
+                    "$date": "2026-12-09T18:18:24+00:00"
+                }
+            },
+            {
+                "estado_anterior": "Resuelto",
+                "estado_nuevo": "Cerrado",
+                "usuario_id": {
+                    "$oid": "6b23548017f2451d250f5c64"
+                },
+                "usuario_nombre": "Daniel Andres",
+                "observacion": "Cierre administrativo y generación de acta disponible.",
+                "fecha": {
+                    "$date": "2026-12-09T18:33:24+00:00"
                 }
             }
         ],
         "updated_at": {
-            "$date": "2026-12-03T07:00:00-05:00"
+            "$date": "2026-12-09T18:18:24+00:00"
         }
     },
     {
         "_id": {
-            "$oid": "6758000000000000000000d2"
+            "$oid": "6b23548117f2451d250f5c7d"
         },
         "codigo_ticket": "TKT-2026-0010",
         "titulo": "Calibración de enfoque y trapezoide en proyector",
-        "descripcion": "Imagen proyectada inclinada respecto al telón.",
+        "descripcion": "Imagen proyectada ligeramente inclinada respecto al telón.",
         "prioridad": "Baja",
         "estado": "Cerrado",
         "activo_id": {
-            "$oid": "67580000000000000000006b"
+            "$oid": "6b23548117f2451d250f5c6e"
         },
         "activo_codigo": "ACT-PRO02-007",
         "activo_nombre": "Proyector BenQ MW560",
         "solicitante_id": {
-            "$oid": "675800000000000000000005"
+            "$oid": "6b23548017f2451d250f5c66"
         },
-        "solicitante_nombre": "María Paredes",
+        "solicitante_nombre": "Darwin Arias",
         "solicitante_email": "docente@espeu.edu.ec",
         "tecnico_id": {
-            "$oid": "675800000000000000000003"
+            "$oid": "6b23548017f2451d250f5c64"
         },
-        "tecnico_nombre": "Javier Morales",
+        "tecnico_nombre": "Daniel Andres",
         "sla_horas": 24,
         "fecha_creacion": {
-            "$date": "2026-12-01T16:00:00-05:00"
+            "$date": "2026-12-08T03:18:24+00:00"
         },
         "fecha_limite_sla": {
-            "$date": "2026-12-02T16:00:00-05:00"
+            "$date": "2026-12-09T03:18:24+00:00"
         },
         "fecha_primera_atencion": {
-            "$date": "2026-12-01T16:25:00-05:00"
+            "$date": "2026-12-08T03:43:24+00:00"
         },
         "fecha_resolucion": {
-            "$date": "2026-12-01T21:00:00-05:00"
+            "$date": "2026-12-08T08:18:24+00:00"
         },
         "sla_cumplido": true,
         "comentarios": [
             {
-                "id": "cmt0010",
+                "id": "3e22b06b44abcc88",
                 "usuario_id": {
-                    "$oid": "675800000000000000000003"
+                    "$oid": "6b23548017f2451d250f5c64"
                 },
-                "usuario_nombre": "Javier Morales",
+                "usuario_nombre": "Daniel Andres",
                 "usuario_rol": "admin_tecnico",
-                "mensaje": "Seguimiento técnico registrado sobre el equipo ACT-PRO02-007.",
+                "mensaje": "Soporte de techo ajustado y geometría calibrada.",
                 "fecha": {
-                    "$date": "2026-12-01T16:40:00-05:00"
+                    "$date": "2026-12-08T07:18:24+00:00"
                 }
             }
         ],
@@ -643,67 +870,115 @@
                 "estado_anterior": null,
                 "estado_nuevo": "Abierto",
                 "usuario_id": {
-                    "$oid": "675800000000000000000005"
+                    "$oid": "6b23548017f2451d250f5c66"
                 },
-                "usuario_nombre": "María Paredes",
+                "usuario_nombre": "Darwin Arias",
                 "observacion": "Ticket registrado en el sistema.",
                 "fecha": {
-                    "$date": "2026-12-01T16:00:00-05:00"
+                    "$date": "2026-12-08T03:18:24+00:00"
+                }
+            },
+            {
+                "estado_anterior": "Abierto",
+                "estado_nuevo": "Abierto",
+                "usuario_id": {
+                    "$oid": "6b23548017f2451d250f5c62"
+                },
+                "usuario_nombre": "Daniel Pupiales",
+                "observacion": "Técnico asignado: Daniel Andres.",
+                "fecha": {
+                    "$date": "2026-12-08T03:28:24+00:00"
+                }
+            },
+            {
+                "estado_anterior": "Abierto",
+                "estado_nuevo": "En Proceso",
+                "usuario_id": {
+                    "$oid": "6b23548017f2451d250f5c64"
+                },
+                "usuario_nombre": "Daniel Andres",
+                "observacion": "Inicio de diagnóstico y atención técnica.",
+                "fecha": {
+                    "$date": "2026-12-08T03:43:24+00:00"
+                }
+            },
+            {
+                "estado_anterior": "En Proceso",
+                "estado_nuevo": "Resuelto",
+                "usuario_id": {
+                    "$oid": "6b23548017f2451d250f5c64"
+                },
+                "usuario_nombre": "Daniel Andres",
+                "observacion": "Incidencia solucionada y verificada.",
+                "fecha": {
+                    "$date": "2026-12-08T08:18:24+00:00"
+                }
+            },
+            {
+                "estado_anterior": "Resuelto",
+                "estado_nuevo": "Cerrado",
+                "usuario_id": {
+                    "$oid": "6b23548017f2451d250f5c64"
+                },
+                "usuario_nombre": "Daniel Andres",
+                "observacion": "Cierre administrativo y generación de acta disponible.",
+                "fecha": {
+                    "$date": "2026-12-08T08:33:24+00:00"
                 }
             }
         ],
         "updated_at": {
-            "$date": "2026-12-01T21:00:00-05:00"
+            "$date": "2026-12-08T08:18:24+00:00"
         }
     },
     {
         "_id": {
-            "$oid": "6758000000000000000000d3"
+            "$oid": "6b23548117f2451d250f5c7e"
         },
         "codigo_ticket": "TKT-2026-0011",
         "titulo": "Configuración de VLAN académica en puertos 1-12",
-        "descripcion": "Segmentar tráfico del laboratorio de seguridad.",
+        "descripcion": "Se requiere segmentar el tráfico del laboratorio de seguridad informática.",
         "prioridad": "Alta",
         "estado": "Resuelto",
         "activo_id": {
-            "$oid": "67580000000000000000006c"
+            "$oid": "6b23548117f2451d250f5c6f"
         },
         "activo_codigo": "ACT-SWI01-008",
         "activo_nombre": "Switch Cisco Catalyst 2960-X 48P",
         "solicitante_id": {
-            "$oid": "675800000000000000000006"
+            "$oid": "6b23548017f2451d250f5c67"
         },
-        "solicitante_nombre": "Mateo Villacís",
+        "solicitante_nombre": "Alpa Cino",
         "solicitante_email": "estudiante@espeu.edu.ec",
         "tecnico_id": {
-            "$oid": "675800000000000000000001"
+            "$oid": "6b23548017f2451d250f5c62"
         },
-        "tecnico_nombre": "Carlos Mendoza",
+        "tecnico_nombre": "Daniel Pupiales",
         "sla_horas": 4,
         "fecha_creacion": {
-            "$date": "2026-11-30T16:00:00-05:00"
+            "$date": "2026-12-07T03:18:24+00:00"
         },
         "fecha_limite_sla": {
-            "$date": "2026-11-30T20:00:00-05:00"
+            "$date": "2026-12-07T07:18:24+00:00"
         },
         "fecha_primera_atencion": {
-            "$date": "2026-11-30T16:25:00-05:00"
+            "$date": "2026-12-07T03:43:24+00:00"
         },
         "fecha_resolucion": {
-            "$date": "2026-11-30T19:00:00-05:00"
+            "$date": "2026-12-07T06:18:24+00:00"
         },
         "sla_cumplido": true,
         "comentarios": [
             {
-                "id": "cmt0011",
+                "id": "b5aafcdda796dde8",
                 "usuario_id": {
-                    "$oid": "675800000000000000000001"
+                    "$oid": "6b23548017f2451d250f5c62"
                 },
-                "usuario_nombre": "Carlos Mendoza",
+                "usuario_nombre": "Daniel Pupiales",
                 "usuario_rol": "admin_tecnico",
-                "mensaje": "Seguimiento técnico registrado sobre el equipo ACT-SWI01-008.",
+                "mensaje": "VLAN 120 configurada y validada con pruebas de ping y trunking.",
                 "fecha": {
-                    "$date": "2026-11-30T16:40:00-05:00"
+                    "$date": "2026-12-07T05:48:24+00:00"
                 }
             }
         ],
@@ -712,67 +987,103 @@
                 "estado_anterior": null,
                 "estado_nuevo": "Abierto",
                 "usuario_id": {
-                    "$oid": "675800000000000000000006"
+                    "$oid": "6b23548017f2451d250f5c67"
                 },
-                "usuario_nombre": "Mateo Villacís",
+                "usuario_nombre": "Alpa Cino",
                 "observacion": "Ticket registrado en el sistema.",
                 "fecha": {
-                    "$date": "2026-11-30T16:00:00-05:00"
+                    "$date": "2026-12-07T03:18:24+00:00"
+                }
+            },
+            {
+                "estado_anterior": "Abierto",
+                "estado_nuevo": "Abierto",
+                "usuario_id": {
+                    "$oid": "6b23548017f2451d250f5c62"
+                },
+                "usuario_nombre": "Daniel Pupiales",
+                "observacion": "Técnico asignado: Daniel Pupiales.",
+                "fecha": {
+                    "$date": "2026-12-07T03:28:24+00:00"
+                }
+            },
+            {
+                "estado_anterior": "Abierto",
+                "estado_nuevo": "En Proceso",
+                "usuario_id": {
+                    "$oid": "6b23548017f2451d250f5c62"
+                },
+                "usuario_nombre": "Daniel Pupiales",
+                "observacion": "Inicio de diagnóstico y atención técnica.",
+                "fecha": {
+                    "$date": "2026-12-07T03:43:24+00:00"
+                }
+            },
+            {
+                "estado_anterior": "En Proceso",
+                "estado_nuevo": "Resuelto",
+                "usuario_id": {
+                    "$oid": "6b23548017f2451d250f5c62"
+                },
+                "usuario_nombre": "Daniel Pupiales",
+                "observacion": "Incidencia solucionada y verificada.",
+                "fecha": {
+                    "$date": "2026-12-07T06:18:24+00:00"
                 }
             }
         ],
         "updated_at": {
-            "$date": "2026-11-30T19:00:00-05:00"
+            "$date": "2026-12-07T06:18:24+00:00"
         }
     },
     {
         "_id": {
-            "$oid": "6758000000000000000000d4"
+            "$oid": "6b23548117f2451d250f5c7f"
         },
         "codigo_ticket": "TKT-2026-0012",
         "titulo": "Fallo de arranque en SSD de laptop de laboratorio",
-        "descripcion": "Error No Bootable Device al encender.",
+        "descripcion": "El equipo muestra error No Bootable Device al encender.",
         "prioridad": "Crítica",
         "estado": "Cerrado",
         "activo_id": {
-            "$oid": "675800000000000000000070"
+            "$oid": "6b23548117f2451d250f5c73"
         },
         "activo_codigo": "ACT-LAB02-012",
         "activo_nombre": "Laptop Asus ExpertBook B1",
         "solicitante_id": {
-            "$oid": "675800000000000000000006"
+            "$oid": "6b23548017f2451d250f5c67"
         },
-        "solicitante_nombre": "Mateo Villacís",
+        "solicitante_nombre": "Alpa Cino",
         "solicitante_email": "estudiante@espeu.edu.ec",
         "tecnico_id": {
-            "$oid": "675800000000000000000002"
+            "$oid": "6b23548017f2451d250f5c63"
         },
-        "tecnico_nombre": "Lucía Andrade",
+        "tecnico_nombre": "Jackeline Rodriguez",
         "sla_horas": 2,
         "fecha_creacion": {
-            "$date": "2026-11-25T16:00:00-05:00"
+            "$date": "2026-12-02T03:18:24+00:00"
         },
         "fecha_limite_sla": {
-            "$date": "2026-11-25T18:00:00-05:00"
+            "$date": "2026-12-02T05:18:24+00:00"
         },
         "fecha_primera_atencion": {
-            "$date": "2026-11-25T16:25:00-05:00"
+            "$date": "2026-12-02T03:43:24+00:00"
         },
         "fecha_resolucion": {
-            "$date": "2026-11-25T20:00:00-05:00"
+            "$date": "2026-12-02T07:18:24+00:00"
         },
         "sla_cumplido": false,
         "comentarios": [
             {
-                "id": "cmt0012",
+                "id": "a4548178e9e23f93",
                 "usuario_id": {
-                    "$oid": "675800000000000000000002"
+                    "$oid": "6b23548017f2451d250f5c63"
                 },
-                "usuario_nombre": "Lucía Andrade",
+                "usuario_nombre": "Jackeline Rodriguez",
                 "usuario_rol": "admin_tecnico",
-                "mensaje": "Seguimiento técnico registrado sobre el equipo ACT-LAB02-012.",
+                "mensaje": "Se reemplazó unidad NVMe y se restauró imagen base del laboratorio.",
                 "fecha": {
-                    "$date": "2026-11-25T16:40:00-05:00"
+                    "$date": "2026-12-02T06:18:24+00:00"
                 }
             }
         ],
@@ -781,22 +1092,70 @@
                 "estado_anterior": null,
                 "estado_nuevo": "Abierto",
                 "usuario_id": {
-                    "$oid": "675800000000000000000006"
+                    "$oid": "6b23548017f2451d250f5c67"
                 },
-                "usuario_nombre": "Mateo Villacís",
+                "usuario_nombre": "Alpa Cino",
                 "observacion": "Ticket registrado en el sistema.",
                 "fecha": {
-                    "$date": "2026-11-25T16:00:00-05:00"
+                    "$date": "2026-12-02T03:18:24+00:00"
+                }
+            },
+            {
+                "estado_anterior": "Abierto",
+                "estado_nuevo": "Abierto",
+                "usuario_id": {
+                    "$oid": "6b23548017f2451d250f5c62"
+                },
+                "usuario_nombre": "Daniel Pupiales",
+                "observacion": "Técnico asignado: Jackeline Rodriguez.",
+                "fecha": {
+                    "$date": "2026-12-02T03:28:24+00:00"
+                }
+            },
+            {
+                "estado_anterior": "Abierto",
+                "estado_nuevo": "En Proceso",
+                "usuario_id": {
+                    "$oid": "6b23548017f2451d250f5c63"
+                },
+                "usuario_nombre": "Jackeline Rodriguez",
+                "observacion": "Inicio de diagnóstico y atención técnica.",
+                "fecha": {
+                    "$date": "2026-12-02T03:43:24+00:00"
+                }
+            },
+            {
+                "estado_anterior": "En Proceso",
+                "estado_nuevo": "Resuelto",
+                "usuario_id": {
+                    "$oid": "6b23548017f2451d250f5c63"
+                },
+                "usuario_nombre": "Jackeline Rodriguez",
+                "observacion": "Incidencia solucionada y verificada.",
+                "fecha": {
+                    "$date": "2026-12-02T07:18:24+00:00"
+                }
+            },
+            {
+                "estado_anterior": "Resuelto",
+                "estado_nuevo": "Cerrado",
+                "usuario_id": {
+                    "$oid": "6b23548017f2451d250f5c63"
+                },
+                "usuario_nombre": "Jackeline Rodriguez",
+                "observacion": "Cierre administrativo y generación de acta disponible.",
+                "fecha": {
+                    "$date": "2026-12-02T07:33:24+00:00"
                 }
             }
         ],
         "updated_at": {
-            "$date": "2026-11-25T20:00:00-05:00"
+            "$date": "2026-12-02T07:18:24+00:00"
         }
     },
     {
         "_id": {
-            "$oid": "6758000000000000000000d5"
+            "$oid": "6b23548117f2451d250f5c80"
         },
         "codigo_ticket": "TKT-2026-0013",
         "titulo": "Sustitución de batería agotada en laptop docente",
@@ -804,44 +1163,44 @@
         "prioridad": "Media",
         "estado": "Cerrado",
         "activo_id": {
-            "$oid": "675800000000000000000067"
+            "$oid": "6b23548117f2451d250f5c6a"
         },
         "activo_codigo": "ACT-DOC02-003",
         "activo_nombre": "Laptop Lenovo ThinkPad T14",
         "solicitante_id": {
-            "$oid": "675800000000000000000005"
+            "$oid": "6b23548017f2451d250f5c66"
         },
-        "solicitante_nombre": "María Paredes",
+        "solicitante_nombre": "Darwin Arias",
         "solicitante_email": "docente@espeu.edu.ec",
         "tecnico_id": {
-            "$oid": "675800000000000000000002"
+            "$oid": "6b23548017f2451d250f5c63"
         },
-        "tecnico_nombre": "Lucía Andrade",
+        "tecnico_nombre": "Jackeline Rodriguez",
         "sla_horas": 12,
         "fecha_creacion": {
-            "$date": "2026-11-23T16:00:00-05:00"
+            "$date": "2026-11-30T03:18:24+00:00"
         },
         "fecha_limite_sla": {
-            "$date": "2026-11-24T04:00:00-05:00"
+            "$date": "2026-11-30T15:18:24+00:00"
         },
         "fecha_primera_atencion": {
-            "$date": "2026-11-23T16:25:00-05:00"
+            "$date": "2026-11-30T03:43:24+00:00"
         },
         "fecha_resolucion": {
-            "$date": "2026-11-23T22:00:00-05:00"
+            "$date": "2026-11-30T09:18:24+00:00"
         },
         "sla_cumplido": true,
         "comentarios": [
             {
-                "id": "cmt0013",
+                "id": "52e2da348de55342",
                 "usuario_id": {
-                    "$oid": "675800000000000000000002"
+                    "$oid": "6b23548017f2451d250f5c63"
                 },
-                "usuario_nombre": "Lucía Andrade",
+                "usuario_nombre": "Jackeline Rodriguez",
                 "usuario_rol": "admin_tecnico",
-                "mensaje": "Seguimiento técnico registrado sobre el equipo ACT-DOC02-003.",
+                "mensaje": "Batería nueva instalada y ciclos verificados.",
                 "fecha": {
-                    "$date": "2026-11-23T16:40:00-05:00"
+                    "$date": "2026-11-30T08:18:24+00:00"
                 }
             }
         ],
@@ -850,67 +1209,115 @@
                 "estado_anterior": null,
                 "estado_nuevo": "Abierto",
                 "usuario_id": {
-                    "$oid": "675800000000000000000005"
+                    "$oid": "6b23548017f2451d250f5c66"
                 },
-                "usuario_nombre": "María Paredes",
+                "usuario_nombre": "Darwin Arias",
                 "observacion": "Ticket registrado en el sistema.",
                 "fecha": {
-                    "$date": "2026-11-23T16:00:00-05:00"
+                    "$date": "2026-11-30T03:18:24+00:00"
+                }
+            },
+            {
+                "estado_anterior": "Abierto",
+                "estado_nuevo": "Abierto",
+                "usuario_id": {
+                    "$oid": "6b23548017f2451d250f5c62"
+                },
+                "usuario_nombre": "Daniel Pupiales",
+                "observacion": "Técnico asignado: Jackeline Rodriguez.",
+                "fecha": {
+                    "$date": "2026-11-30T03:28:24+00:00"
+                }
+            },
+            {
+                "estado_anterior": "Abierto",
+                "estado_nuevo": "En Proceso",
+                "usuario_id": {
+                    "$oid": "6b23548017f2451d250f5c63"
+                },
+                "usuario_nombre": "Jackeline Rodriguez",
+                "observacion": "Inicio de diagnóstico y atención técnica.",
+                "fecha": {
+                    "$date": "2026-11-30T03:43:24+00:00"
+                }
+            },
+            {
+                "estado_anterior": "En Proceso",
+                "estado_nuevo": "Resuelto",
+                "usuario_id": {
+                    "$oid": "6b23548017f2451d250f5c63"
+                },
+                "usuario_nombre": "Jackeline Rodriguez",
+                "observacion": "Incidencia solucionada y verificada.",
+                "fecha": {
+                    "$date": "2026-11-30T09:18:24+00:00"
+                }
+            },
+            {
+                "estado_anterior": "Resuelto",
+                "estado_nuevo": "Cerrado",
+                "usuario_id": {
+                    "$oid": "6b23548017f2451d250f5c63"
+                },
+                "usuario_nombre": "Jackeline Rodriguez",
+                "observacion": "Cierre administrativo y generación de acta disponible.",
+                "fecha": {
+                    "$date": "2026-11-30T09:33:24+00:00"
                 }
             }
         ],
         "updated_at": {
-            "$date": "2026-11-23T22:00:00-05:00"
+            "$date": "2026-11-30T09:18:24+00:00"
         }
     },
     {
         "_id": {
-            "$oid": "6758000000000000000000d6"
+            "$oid": "6b23548117f2451d250f5c81"
         },
         "codigo_ticket": "TKT-2026-0014",
         "titulo": "Mantenimiento preventivo y limpieza de filtro de aire",
-        "descripcion": "Alerta térmica preventiva en el proyector.",
+        "descripcion": "Alerta térmica preventiva en el proyector de Aula Magna.",
         "prioridad": "Alta",
         "estado": "Cerrado",
         "activo_id": {
-            "$oid": "67580000000000000000006a"
+            "$oid": "6b23548117f2451d250f5c6d"
         },
         "activo_codigo": "ACT-PRO01-006",
         "activo_nombre": "Proyector Epson PowerLite X49",
         "solicitante_id": {
-            "$oid": "675800000000000000000005"
+            "$oid": "6b23548017f2451d250f5c66"
         },
-        "solicitante_nombre": "María Paredes",
+        "solicitante_nombre": "Darwin Arias",
         "solicitante_email": "docente@espeu.edu.ec",
         "tecnico_id": {
-            "$oid": "675800000000000000000003"
+            "$oid": "6b23548017f2451d250f5c64"
         },
-        "tecnico_nombre": "Javier Morales",
+        "tecnico_nombre": "Daniel Andres",
         "sla_horas": 4,
         "fecha_creacion": {
-            "$date": "2026-11-15T16:00:00-05:00"
+            "$date": "2026-11-22T03:18:24+00:00"
         },
         "fecha_limite_sla": {
-            "$date": "2026-11-15T20:00:00-05:00"
+            "$date": "2026-11-22T07:18:24+00:00"
         },
         "fecha_primera_atencion": {
-            "$date": "2026-11-15T16:25:00-05:00"
+            "$date": "2026-11-22T03:43:24+00:00"
         },
         "fecha_resolucion": {
-            "$date": "2026-11-15T18:00:00-05:00"
+            "$date": "2026-11-22T05:18:24+00:00"
         },
         "sla_cumplido": true,
         "comentarios": [
             {
-                "id": "cmt0014",
+                "id": "b4d7383f10de0be3",
                 "usuario_id": {
-                    "$oid": "675800000000000000000003"
+                    "$oid": "6b23548017f2451d250f5c64"
                 },
-                "usuario_nombre": "Javier Morales",
+                "usuario_nombre": "Daniel Andres",
                 "usuario_rol": "admin_tecnico",
-                "mensaje": "Seguimiento técnico registrado sobre el equipo ACT-PRO01-006.",
+                "mensaje": "Filtro reemplazado y contador de horas de lámpara reiniciado.",
                 "fecha": {
-                    "$date": "2026-11-15T16:40:00-05:00"
+                    "$date": "2026-11-22T04:53:24+00:00"
                 }
             }
         ],
@@ -919,67 +1326,115 @@
                 "estado_anterior": null,
                 "estado_nuevo": "Abierto",
                 "usuario_id": {
-                    "$oid": "675800000000000000000005"
+                    "$oid": "6b23548017f2451d250f5c66"
                 },
-                "usuario_nombre": "María Paredes",
+                "usuario_nombre": "Darwin Arias",
                 "observacion": "Ticket registrado en el sistema.",
                 "fecha": {
-                    "$date": "2026-11-15T16:00:00-05:00"
+                    "$date": "2026-11-22T03:18:24+00:00"
+                }
+            },
+            {
+                "estado_anterior": "Abierto",
+                "estado_nuevo": "Abierto",
+                "usuario_id": {
+                    "$oid": "6b23548017f2451d250f5c62"
+                },
+                "usuario_nombre": "Daniel Pupiales",
+                "observacion": "Técnico asignado: Daniel Andres.",
+                "fecha": {
+                    "$date": "2026-11-22T03:28:24+00:00"
+                }
+            },
+            {
+                "estado_anterior": "Abierto",
+                "estado_nuevo": "En Proceso",
+                "usuario_id": {
+                    "$oid": "6b23548017f2451d250f5c64"
+                },
+                "usuario_nombre": "Daniel Andres",
+                "observacion": "Inicio de diagnóstico y atención técnica.",
+                "fecha": {
+                    "$date": "2026-11-22T03:43:24+00:00"
+                }
+            },
+            {
+                "estado_anterior": "En Proceso",
+                "estado_nuevo": "Resuelto",
+                "usuario_id": {
+                    "$oid": "6b23548017f2451d250f5c64"
+                },
+                "usuario_nombre": "Daniel Andres",
+                "observacion": "Incidencia solucionada y verificada.",
+                "fecha": {
+                    "$date": "2026-11-22T05:18:24+00:00"
+                }
+            },
+            {
+                "estado_anterior": "Resuelto",
+                "estado_nuevo": "Cerrado",
+                "usuario_id": {
+                    "$oid": "6b23548017f2451d250f5c64"
+                },
+                "usuario_nombre": "Daniel Andres",
+                "observacion": "Cierre administrativo y generación de acta disponible.",
+                "fecha": {
+                    "$date": "2026-11-22T05:33:24+00:00"
                 }
             }
         ],
         "updated_at": {
-            "$date": "2026-11-15T18:00:00-05:00"
+            "$date": "2026-11-22T05:18:24+00:00"
         }
     },
     {
         "_id": {
-            "$oid": "6758000000000000000000d7"
+            "$oid": "6b23548117f2451d250f5c82"
         },
         "codigo_ticket": "TKT-2026-0015",
         "titulo": "Respaldo de configuración running-config del switch core",
-        "descripcion": "Respaldo programado previo a auditoría interna.",
+        "descripcion": "Respaldo programado previo a auditoría interna TI.",
         "prioridad": "Baja",
         "estado": "Cerrado",
         "activo_id": {
-            "$oid": "67580000000000000000006c"
+            "$oid": "6b23548117f2451d250f5c6f"
         },
         "activo_codigo": "ACT-SWI01-008",
         "activo_nombre": "Switch Cisco Catalyst 2960-X 48P",
         "solicitante_id": {
-            "$oid": "675800000000000000000001"
+            "$oid": "6b23548017f2451d250f5c62"
         },
-        "solicitante_nombre": "Carlos Mendoza",
+        "solicitante_nombre": "Daniel Pupiales",
         "solicitante_email": "admin.ti@espeu.edu.ec",
         "tecnico_id": {
-            "$oid": "675800000000000000000001"
+            "$oid": "6b23548017f2451d250f5c62"
         },
-        "tecnico_nombre": "Carlos Mendoza",
+        "tecnico_nombre": "Daniel Pupiales",
         "sla_horas": 24,
         "fecha_creacion": {
-            "$date": "2026-11-08T16:00:00-05:00"
+            "$date": "2026-11-15T03:18:24+00:00"
         },
         "fecha_limite_sla": {
-            "$date": "2026-11-09T16:00:00-05:00"
+            "$date": "2026-11-16T03:18:24+00:00"
         },
         "fecha_primera_atencion": {
-            "$date": "2026-11-08T16:25:00-05:00"
+            "$date": "2026-11-15T03:43:24+00:00"
         },
         "fecha_resolucion": {
-            "$date": "2026-11-08T19:00:00-05:00"
+            "$date": "2026-11-15T06:18:24+00:00"
         },
         "sla_cumplido": true,
         "comentarios": [
             {
-                "id": "cmt0015",
+                "id": "447fa0940190ac44",
                 "usuario_id": {
-                    "$oid": "675800000000000000000001"
+                    "$oid": "6b23548017f2451d250f5c62"
                 },
-                "usuario_nombre": "Carlos Mendoza",
+                "usuario_nombre": "Daniel Pupiales",
                 "usuario_rol": "admin_tecnico",
-                "mensaje": "Seguimiento técnico registrado sobre el equipo ACT-SWI01-008.",
+                "mensaje": "Configuración respaldada en servidor TFTP institucional.",
                 "fecha": {
-                    "$date": "2026-11-08T16:40:00-05:00"
+                    "$date": "2026-11-15T05:18:24+00:00"
                 }
             }
         ],
@@ -988,67 +1443,115 @@
                 "estado_anterior": null,
                 "estado_nuevo": "Abierto",
                 "usuario_id": {
-                    "$oid": "675800000000000000000001"
+                    "$oid": "6b23548017f2451d250f5c62"
                 },
-                "usuario_nombre": "Carlos Mendoza",
+                "usuario_nombre": "Daniel Pupiales",
                 "observacion": "Ticket registrado en el sistema.",
                 "fecha": {
-                    "$date": "2026-11-08T16:00:00-05:00"
+                    "$date": "2026-11-15T03:18:24+00:00"
+                }
+            },
+            {
+                "estado_anterior": "Abierto",
+                "estado_nuevo": "Abierto",
+                "usuario_id": {
+                    "$oid": "6b23548017f2451d250f5c62"
+                },
+                "usuario_nombre": "Daniel Pupiales",
+                "observacion": "Técnico asignado: Daniel Pupiales.",
+                "fecha": {
+                    "$date": "2026-11-15T03:28:24+00:00"
+                }
+            },
+            {
+                "estado_anterior": "Abierto",
+                "estado_nuevo": "En Proceso",
+                "usuario_id": {
+                    "$oid": "6b23548017f2451d250f5c62"
+                },
+                "usuario_nombre": "Daniel Pupiales",
+                "observacion": "Inicio de diagnóstico y atención técnica.",
+                "fecha": {
+                    "$date": "2026-11-15T03:43:24+00:00"
+                }
+            },
+            {
+                "estado_anterior": "En Proceso",
+                "estado_nuevo": "Resuelto",
+                "usuario_id": {
+                    "$oid": "6b23548017f2451d250f5c62"
+                },
+                "usuario_nombre": "Daniel Pupiales",
+                "observacion": "Incidencia solucionada y verificada.",
+                "fecha": {
+                    "$date": "2026-11-15T06:18:24+00:00"
+                }
+            },
+            {
+                "estado_anterior": "Resuelto",
+                "estado_nuevo": "Cerrado",
+                "usuario_id": {
+                    "$oid": "6b23548017f2451d250f5c62"
+                },
+                "usuario_nombre": "Daniel Pupiales",
+                "observacion": "Cierre administrativo y generación de acta disponible.",
+                "fecha": {
+                    "$date": "2026-11-15T06:33:24+00:00"
                 }
             }
         ],
         "updated_at": {
-            "$date": "2026-11-08T19:00:00-05:00"
+            "$date": "2026-11-15T06:18:24+00:00"
         }
     },
     {
         "_id": {
-            "$oid": "6758000000000000000000d8"
+            "$oid": "6b23548117f2451d250f5c83"
         },
         "codigo_ticket": "TKT-2026-0016",
         "titulo": "Ruido mecánico en ventilador de laptop HP ProBook",
-        "descripcion": "Ventilador CPU genera vibración excesiva.",
+        "descripcion": "Ventilador CPU genera vibración excesiva durante compilaciones.",
         "prioridad": "Media",
         "estado": "Cerrado",
         "activo_id": {
-            "$oid": "675800000000000000000066"
+            "$oid": "6b23548117f2451d250f5c69"
         },
         "activo_codigo": "ACT-LAB01-002",
         "activo_nombre": "Laptop HP ProBook 450 G9 #02",
         "solicitante_id": {
-            "$oid": "675800000000000000000006"
+            "$oid": "6b23548017f2451d250f5c67"
         },
-        "solicitante_nombre": "Mateo Villacís",
+        "solicitante_nombre": "Alpa Cino",
         "solicitante_email": "estudiante@espeu.edu.ec",
         "tecnico_id": {
-            "$oid": "675800000000000000000002"
+            "$oid": "6b23548017f2451d250f5c63"
         },
-        "tecnico_nombre": "Lucía Andrade",
+        "tecnico_nombre": "Jackeline Rodriguez",
         "sla_horas": 12,
         "fecha_creacion": {
-            "$date": "2026-11-04T16:00:00-05:00"
+            "$date": "2026-11-11T03:18:24+00:00"
         },
         "fecha_limite_sla": {
-            "$date": "2026-11-05T04:00:00-05:00"
+            "$date": "2026-11-11T15:18:24+00:00"
         },
         "fecha_primera_atencion": {
-            "$date": "2026-11-04T16:25:00-05:00"
+            "$date": "2026-11-11T03:43:24+00:00"
         },
         "fecha_resolucion": {
-            "$date": "2026-11-05T10:00:00-05:00"
+            "$date": "2026-11-11T21:18:24+00:00"
         },
         "sla_cumplido": false,
         "comentarios": [
             {
-                "id": "cmt0016",
+                "id": "b687de7eb3e0025c",
                 "usuario_id": {
-                    "$oid": "675800000000000000000002"
+                    "$oid": "6b23548017f2451d250f5c63"
                 },
-                "usuario_nombre": "Lucía Andrade",
+                "usuario_nombre": "Jackeline Rodriguez",
                 "usuario_rol": "admin_tecnico",
-                "mensaje": "Seguimiento técnico registrado sobre el equipo ACT-LAB01-002.",
+                "mensaje": "Cambio de cooler y renovación de pasta térmica completados.",
                 "fecha": {
-                    "$date": "2026-11-04T16:40:00-05:00"
+                    "$date": "2026-11-11T20:18:24+00:00"
                 }
             }
         ],
@@ -1057,67 +1560,115 @@
                 "estado_anterior": null,
                 "estado_nuevo": "Abierto",
                 "usuario_id": {
-                    "$oid": "675800000000000000000006"
+                    "$oid": "6b23548017f2451d250f5c67"
                 },
-                "usuario_nombre": "Mateo Villacís",
+                "usuario_nombre": "Alpa Cino",
                 "observacion": "Ticket registrado en el sistema.",
                 "fecha": {
-                    "$date": "2026-11-04T16:00:00-05:00"
+                    "$date": "2026-11-11T03:18:24+00:00"
+                }
+            },
+            {
+                "estado_anterior": "Abierto",
+                "estado_nuevo": "Abierto",
+                "usuario_id": {
+                    "$oid": "6b23548017f2451d250f5c62"
+                },
+                "usuario_nombre": "Daniel Pupiales",
+                "observacion": "Técnico asignado: Jackeline Rodriguez.",
+                "fecha": {
+                    "$date": "2026-11-11T03:28:24+00:00"
+                }
+            },
+            {
+                "estado_anterior": "Abierto",
+                "estado_nuevo": "En Proceso",
+                "usuario_id": {
+                    "$oid": "6b23548017f2451d250f5c63"
+                },
+                "usuario_nombre": "Jackeline Rodriguez",
+                "observacion": "Inicio de diagnóstico y atención técnica.",
+                "fecha": {
+                    "$date": "2026-11-11T03:43:24+00:00"
+                }
+            },
+            {
+                "estado_anterior": "En Proceso",
+                "estado_nuevo": "Resuelto",
+                "usuario_id": {
+                    "$oid": "6b23548017f2451d250f5c63"
+                },
+                "usuario_nombre": "Jackeline Rodriguez",
+                "observacion": "Incidencia solucionada y verificada.",
+                "fecha": {
+                    "$date": "2026-11-11T21:18:24+00:00"
+                }
+            },
+            {
+                "estado_anterior": "Resuelto",
+                "estado_nuevo": "Cerrado",
+                "usuario_id": {
+                    "$oid": "6b23548017f2451d250f5c63"
+                },
+                "usuario_nombre": "Jackeline Rodriguez",
+                "observacion": "Cierre administrativo y generación de acta disponible.",
+                "fecha": {
+                    "$date": "2026-11-11T21:33:24+00:00"
                 }
             }
         ],
         "updated_at": {
-            "$date": "2026-11-05T10:00:00-05:00"
+            "$date": "2026-11-11T21:18:24+00:00"
         }
     },
     {
         "_id": {
-            "$oid": "6758000000000000000000d9"
+            "$oid": "6b23548117f2451d250f5c84"
         },
         "codigo_ticket": "TKT-2026-0017",
         "titulo": "Configuración de escáner a carpeta de red SMB",
-        "descripcion": "Los documentos escaneados no se guardan en red.",
+        "descripcion": "Los documentos escaneados no se guardan en el recurso compartido de Secretaría.",
         "prioridad": "Media",
         "estado": "Resuelto",
         "activo_id": {
-            "$oid": "675800000000000000000068"
+            "$oid": "6b23548117f2451d250f5c6b"
         },
         "activo_codigo": "ACT-IMP01-004",
         "activo_nombre": "Impresora Multifunción HP LaserJet Pro",
         "solicitante_id": {
-            "$oid": "675800000000000000000005"
+            "$oid": "6b23548017f2451d250f5c66"
         },
-        "solicitante_nombre": "María Paredes",
+        "solicitante_nombre": "Darwin Arias",
         "solicitante_email": "docente@espeu.edu.ec",
         "tecnico_id": {
-            "$oid": "675800000000000000000003"
+            "$oid": "6b23548017f2451d250f5c64"
         },
-        "tecnico_nombre": "Javier Morales",
+        "tecnico_nombre": "Daniel Andres",
         "sla_horas": 12,
         "fecha_creacion": {
-            "$date": "2026-12-09T16:00:00-05:00"
+            "$date": "2026-12-16T03:18:24+00:00"
         },
         "fecha_limite_sla": {
-            "$date": "2026-12-10T04:00:00-05:00"
+            "$date": "2026-12-16T15:18:24+00:00"
         },
         "fecha_primera_atencion": {
-            "$date": "2026-12-09T16:25:00-05:00"
+            "$date": "2026-12-16T03:43:24+00:00"
         },
         "fecha_resolucion": {
-            "$date": "2026-12-09T21:00:00-05:00"
+            "$date": "2026-12-16T08:18:24+00:00"
         },
         "sla_cumplido": true,
         "comentarios": [
             {
-                "id": "cmt0017",
+                "id": "34d39b37e0c6a002",
                 "usuario_id": {
-                    "$oid": "675800000000000000000003"
+                    "$oid": "6b23548017f2451d250f5c64"
                 },
-                "usuario_nombre": "Javier Morales",
+                "usuario_nombre": "Daniel Andres",
                 "usuario_rol": "admin_tecnico",
-                "mensaje": "Seguimiento técnico registrado sobre el equipo ACT-IMP01-004.",
+                "mensaje": "Actualizadas credenciales de servicio SMBv2 en el panel web del equipo.",
                 "fecha": {
-                    "$date": "2026-12-09T16:40:00-05:00"
+                    "$date": "2026-12-16T07:18:24+00:00"
                 }
             }
         ],
@@ -1126,82 +1677,117 @@
                 "estado_anterior": null,
                 "estado_nuevo": "Abierto",
                 "usuario_id": {
-                    "$oid": "675800000000000000000005"
+                    "$oid": "6b23548017f2451d250f5c66"
                 },
-                "usuario_nombre": "María Paredes",
+                "usuario_nombre": "Darwin Arias",
                 "observacion": "Ticket registrado en el sistema.",
                 "fecha": {
-                    "$date": "2026-12-09T16:00:00-05:00"
+                    "$date": "2026-12-16T03:18:24+00:00"
+                }
+            },
+            {
+                "estado_anterior": "Abierto",
+                "estado_nuevo": "Abierto",
+                "usuario_id": {
+                    "$oid": "6b23548017f2451d250f5c62"
+                },
+                "usuario_nombre": "Daniel Pupiales",
+                "observacion": "Técnico asignado: Daniel Andres.",
+                "fecha": {
+                    "$date": "2026-12-16T03:28:24+00:00"
+                }
+            },
+            {
+                "estado_anterior": "Abierto",
+                "estado_nuevo": "En Proceso",
+                "usuario_id": {
+                    "$oid": "6b23548017f2451d250f5c64"
+                },
+                "usuario_nombre": "Daniel Andres",
+                "observacion": "Inicio de diagnóstico y atención técnica.",
+                "fecha": {
+                    "$date": "2026-12-16T03:43:24+00:00"
+                }
+            },
+            {
+                "estado_anterior": "En Proceso",
+                "estado_nuevo": "Resuelto",
+                "usuario_id": {
+                    "$oid": "6b23548017f2451d250f5c64"
+                },
+                "usuario_nombre": "Daniel Andres",
+                "observacion": "Incidencia solucionada y verificada.",
+                "fecha": {
+                    "$date": "2026-12-16T08:18:24+00:00"
                 }
             }
         ],
         "updated_at": {
-            "$date": "2026-12-09T21:00:00-05:00"
+            "$date": "2026-12-16T08:18:24+00:00"
         }
     },
     {
         "_id": {
-            "$oid": "6758000000000000000000da"
+            "$oid": "6b23548117f2451d250f5c85"
         },
         "codigo_ticket": "TKT-2026-0018",
         "titulo": "Instalación de cliente Git y VS Code en equipo #01",
-        "descripcion": "Preparación de entorno de desarrollo web.",
+        "descripcion": "Preparación de entorno de desarrollo para asignatura Aplicaciones Web.",
         "prioridad": "Baja",
         "estado": "Abierto",
         "activo_id": {
-            "$oid": "675800000000000000000065"
+            "$oid": "6b23548017f2451d250f5c68"
         },
         "activo_codigo": "ACT-LAB01-001",
         "activo_nombre": "Laptop Dell Latitude 5430 #01",
         "solicitante_id": {
-            "$oid": "675800000000000000000006"
+            "$oid": "6b23548017f2451d250f5c67"
         },
-        "solicitante_nombre": "Mateo Villacís",
+        "solicitante_nombre": "Alpa Cino",
         "solicitante_email": "estudiante@espeu.edu.ec",
         "tecnico_id": {
-            "$oid": "675800000000000000000002"
+            "$oid": "6b23548017f2451d250f5c63"
         },
-        "tecnico_nombre": "Lucía Andrade",
+        "tecnico_nombre": "Jackeline Rodriguez",
         "sla_horas": 24,
         "fecha_creacion": {
-            "$date": "2026-12-10T14:00:00-05:00"
+            "$date": "2026-12-17T01:18:24+00:00"
         },
         "fecha_limite_sla": {
-            "$date": "2026-12-11T14:00:00-05:00"
+            "$date": "2026-12-18T01:18:24+00:00"
         },
         "fecha_primera_atencion": null,
         "fecha_resolucion": null,
         "sla_cumplido": null,
-        "comentarios": [
-            {
-                "id": "cmt0018",
-                "usuario_id": {
-                    "$oid": "675800000000000000000002"
-                },
-                "usuario_nombre": "Lucía Andrade",
-                "usuario_rol": "admin_tecnico",
-                "mensaje": "Seguimiento técnico registrado sobre el equipo ACT-LAB01-001.",
-                "fecha": {
-                    "$date": "2026-12-10T14:40:00-05:00"
-                }
-            }
-        ],
+        "comentarios": [],
         "historial_estados": [
             {
                 "estado_anterior": null,
                 "estado_nuevo": "Abierto",
                 "usuario_id": {
-                    "$oid": "675800000000000000000006"
+                    "$oid": "6b23548017f2451d250f5c67"
                 },
-                "usuario_nombre": "Mateo Villacís",
+                "usuario_nombre": "Alpa Cino",
                 "observacion": "Ticket registrado en el sistema.",
                 "fecha": {
-                    "$date": "2026-12-10T14:00:00-05:00"
+                    "$date": "2026-12-17T01:18:24+00:00"
+                }
+            },
+            {
+                "estado_anterior": "Abierto",
+                "estado_nuevo": "Abierto",
+                "usuario_id": {
+                    "$oid": "6b23548017f2451d250f5c62"
+                },
+                "usuario_nombre": "Daniel Pupiales",
+                "observacion": "Técnico asignado: Jackeline Rodriguez.",
+                "fecha": {
+                    "$date": "2026-12-17T01:28:24+00:00"
                 }
             }
         ],
         "updated_at": {
-            "$date": "2026-12-10T16:00:00-05:00"
+            "$date": "2026-12-17T03:18:24+00:00"
         }
     }
 ]

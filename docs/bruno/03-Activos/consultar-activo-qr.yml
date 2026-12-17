@@ -1,0 +1,15 @@
+info:
+  name: Consultar Activo por Codigo QR
+  type: http
+  seq: 2
+
+http:
+  method: GET
+  url: "{{base_url}}/activos?codigo=ACT-LAB01-001"
+  headers:
+    - name: Accept
+      value: application/json
+
+settings:
+  encodeUrl: true
+  followRedirects: true

@@ -1,0 +1,24 @@
+info:
+  name: Cambiar Estado del Ticket
+  type: http
+  seq: 5
+
+http:
+  method: PATCH
+  url: "{{base_url}}/tickets/{{ticket_id}}/estado"
+  headers:
+    - name: Content-Type
+      value: application/json
+    - name: Accept
+      value: application/json
+  body:
+    type: json
+    data: |-
+      {
+        "estado": "Resuelto",
+        "observacion": "Teclado limpiado y probado con éxito."
+      }
+
+settings:
+  encodeUrl: true
+  followRedirects: true

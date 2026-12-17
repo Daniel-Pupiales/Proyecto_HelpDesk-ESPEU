@@ -1,0 +1,30 @@
+info:
+  name: Actualizar Activo
+  type: http
+  seq: 4
+
+http:
+  method: PUT
+  url: "{{base_url}}/activos/{{activo_id}}"
+  headers:
+    - name: Content-Type
+      value: application/json
+    - name: Accept
+      value: application/json
+  body:
+    type: json
+    data: |-
+      {
+        "codigo": "ACT-LAB03-099",
+        "nombre": "Proyector Epson L210W Actualizado",
+        "categoria": "Proyectores",
+        "marca": "Epson",
+        "modelo": "PowerLite L210W",
+        "numero_serie": "EPSL210-2026-099",
+        "ubicacion": "Aula Magna C-101",
+        "estado": "En Mantenimiento"
+      }
+
+settings:
+  encodeUrl: true
+  followRedirects: true

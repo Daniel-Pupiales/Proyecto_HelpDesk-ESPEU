@@ -1,0 +1,15 @@
+info:
+  name: Cerrar Sesion (Logout)
+  type: http
+  seq: 4
+
+http:
+  method: POST
+  url: "{{base_url}}/auth/logout"
+  headers:
+    - name: Accept
+      value: application/json
+
+settings:
+  encodeUrl: true
+  followRedirects: true

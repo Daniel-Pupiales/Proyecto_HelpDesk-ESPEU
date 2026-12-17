@@ -1,0 +1,24 @@
+info:
+  name: Listar Activos
+  type: http
+  seq: 1
+
+http:
+  method: GET
+  url: "{{base_url}}/activos"
+  headers:
+    - name: Accept
+      value: application/json
+
+runtime:
+  scripts:
+    - type: tests
+      code: |
+        const data = res.body && res.body.data;
+        if (data && Array.isArray(data.activos) && data.activos.length > 0) {
+          bru.setEnvVar("activo_id", data.activos[0].id);
+        }
+
+settings:
+  encodeUrl: true
+  followRedirects: true

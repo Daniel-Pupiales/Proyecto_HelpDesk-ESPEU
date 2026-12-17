@@ -30,13 +30,13 @@ try {
 
     $now = new DateTimeImmutable('now');
     $nowUtc = BaseModel::toUtcDateTime($now);
-    $demoPassword = password_hash('DemoEspeu#2026', PASSWORD_BCRYPT);
+    $demoPassword = password_hash('espe123', PASSWORD_BCRYPT);
 
     // 1. Insertar Usuarios (4 Administrador/Técnico + 2 Usuario Final)
     $usersSeed = [
         [
             '_id' => new ObjectId(),
-            'nombre' => 'Carlos Mendoza',
+            'nombre' => 'Daniel Pupiales',
             'email' => 'admin.ti@espeu.edu.ec',
             'password_hash' => $demoPassword,
             'rol' => 'admin_tecnico',
@@ -49,8 +49,8 @@ try {
         ],
         [
             '_id' => new ObjectId(),
-            'nombre' => 'Lucía Andrade',
-            'email' => 'lucia.tecnico@espeu.edu.ec',
+            'nombre' => 'Jackeline Rodriguez',
+            'email' => 'jackeline.tecnico@espeu.edu.ec',
             'password_hash' => $demoPassword,
             'rol' => 'admin_tecnico',
             'departamento' => 'Soporte Técnico Campus Matriz',
@@ -62,8 +62,8 @@ try {
         ],
         [
             '_id' => new ObjectId(),
-            'nombre' => 'Javier Morales',
-            'email' => 'javier.tecnico@espeu.edu.ec',
+            'nombre' => 'Daniel Andres',
+            'email' => 'andres.tecnico@espeu.edu.ec',
             'password_hash' => $demoPassword,
             'rol' => 'admin_tecnico',
             'departamento' => 'Soporte Técnico Aulas y Labs',
@@ -75,8 +75,8 @@ try {
         ],
         [
             '_id' => new ObjectId(),
-            'nombre' => 'Sofía Herrera',
-            'email' => 'sofia.inactivo@espeu.edu.ec',
+            'nombre' => 'Jackeline Nicole',
+            'email' => 'nicole.inactivo@espeu.edu.ec',
             'password_hash' => $demoPassword,
             'rol' => 'admin_tecnico',
             'departamento' => 'Soporte Técnico Campus Matriz',
@@ -88,7 +88,7 @@ try {
         ],
         [
             '_id' => new ObjectId(),
-            'nombre' => 'María Paredes',
+            'nombre' => 'Darwin Arias',
             'email' => 'docente@espeu.edu.ec',
             'password_hash' => $demoPassword,
             'rol' => 'usuario_final',
@@ -101,7 +101,7 @@ try {
         ],
         [
             '_id' => new ObjectId(),
-            'nombre' => 'Mateo Villacís',
+            'nombre' => 'Alpa Cino',
             'email' => 'estudiante@espeu.edu.ec',
             'password_hash' => $demoPassword,
             'rol' => 'usuario_final',

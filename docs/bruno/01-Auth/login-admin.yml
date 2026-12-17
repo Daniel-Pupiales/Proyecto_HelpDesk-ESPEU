@@ -1,0 +1,24 @@
+info:
+  name: Login Administrador Tecnico
+  type: http
+  seq: 1
+
+http:
+  method: POST
+  url: "{{base_url}}/auth/login"
+  headers:
+    - name: Content-Type
+      value: application/json
+    - name: Accept
+      value: application/json
+  body:
+    type: json
+    data: |-
+      {
+        "email": "admin.ti@espeu.edu.ec",
+        "password": "espe123"
+      }
+
+settings:
+  encodeUrl: true
+  followRedirects: true

@@ -1,0 +1,15 @@
+info:
+  name: Eliminar Activo
+  type: http
+  seq: 6
+
+http:
+  method: DELETE
+  url: "{{base_url}}/activos/{{activo_id}}"
+  headers:
+    - name: Accept
+      value: application/json
+
+settings:
+  encodeUrl: true
+  followRedirects: true

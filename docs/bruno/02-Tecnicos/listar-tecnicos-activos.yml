@@ -1,0 +1,24 @@
+info:
+  name: Listar Tecnicos Activos
+  type: http
+  seq: 1
+
+http:
+  method: GET
+  url: "{{base_url}}/tecnicos?activos=1"
+  headers:
+    - name: Accept
+      value: application/json
+
+runtime:
+  scripts:
+    - type: tests
+      code: |
+        const data = res.body && res.body.data;
+        if (data && Array.isArray(data.tecnicos) && data.tecnicos.length > 0) {
+          bru.setEnvVar("tecnico_id", data.tecnicos[0].id);
+        }
+
+settings:
+  encodeUrl: true
+  followRedirects: true

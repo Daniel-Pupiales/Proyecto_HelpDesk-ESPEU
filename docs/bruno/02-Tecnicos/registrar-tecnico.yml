@@ -1,0 +1,38 @@
+info:
+  name: Registrar Nuevo Tecnico
+  type: http
+  seq: 2
+
+http:
+  method: POST
+  url: "{{base_url}}/usuarios"
+  headers:
+    - name: Content-Type
+      value: application/json
+    - name: Accept
+      value: application/json
+  body:
+    type: json
+    data: |-
+      {
+        "nombre": "Diego Torres",
+        "email": "diego.tecnico@espeu.edu.ec",
+        "password": "espe123",
+        "rol": "admin_tecnico",
+        "departamento": "Soporte Técnico TI",
+        "especialidad": "Redes y Fibra Óptica",
+        "telefono": "0993003001"
+      }
+
+runtime:
+  scripts:
+    - type: tests
+      code: |
+        const data = res.body && res.body.data;
+        if (data && data.usuario && data.usuario.id) {
+          bru.setEnvVar("tecnico_id", data.usuario.id);
+        }
+
+settings:
+  encodeUrl: true
+  followRedirects: true

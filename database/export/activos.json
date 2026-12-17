@@ -1,7 +1,7 @@
 [
     {
         "_id": {
-            "$oid": "675800000000000000000065"
+            "$oid": "6b23548017f2451d250f5c68"
         },
         "codigo": "ACT-LAB01-001",
         "nombre": "Laptop Dell Latitude 5430 #01",
@@ -14,15 +14,15 @@
         "qr_contenido": "ACT-LAB01-001",
         "qr_imagen_path": "storage/qr/ACT-LAB01-001.png",
         "fecha_registro": {
-            "$date": "2026-11-10T16:00:00-05:00"
+            "$date": "2026-11-17T03:18:24+00:00"
         },
         "updated_at": {
-            "$date": "2026-12-10T16:00:00-05:00"
+            "$date": "2026-12-17T03:18:24+00:00"
         }
     },
     {
         "_id": {
-            "$oid": "675800000000000000000066"
+            "$oid": "6b23548117f2451d250f5c69"
         },
         "codigo": "ACT-LAB01-002",
         "nombre": "Laptop HP ProBook 450 G9 #02",
@@ -35,15 +35,15 @@
         "qr_contenido": "ACT-LAB01-002",
         "qr_imagen_path": "storage/qr/ACT-LAB01-002.png",
         "fecha_registro": {
-            "$date": "2026-11-11T16:00:00-05:00"
+            "$date": "2026-11-18T03:18:24+00:00"
         },
         "updated_at": {
-            "$date": "2026-12-10T16:00:00-05:00"
+            "$date": "2026-12-17T03:18:24+00:00"
         }
     },
     {
         "_id": {
-            "$oid": "675800000000000000000067"
+            "$oid": "6b23548117f2451d250f5c6a"
         },
         "codigo": "ACT-DOC02-003",
         "nombre": "Laptop Lenovo ThinkPad T14",
@@ -56,15 +56,15 @@
         "qr_contenido": "ACT-DOC02-003",
         "qr_imagen_path": "storage/qr/ACT-DOC02-003.png",
         "fecha_registro": {
-            "$date": "2026-11-12T16:00:00-05:00"
+            "$date": "2026-11-19T03:18:24+00:00"
         },
         "updated_at": {
-            "$date": "2026-12-10T16:00:00-05:00"
+            "$date": "2026-12-17T03:18:24+00:00"
         }
     },
     {
         "_id": {
-            "$oid": "675800000000000000000068"
+            "$oid": "6b23548117f2451d250f5c6b"
         },
         "codigo": "ACT-IMP01-004",
         "nombre": "Impresora Multifunción HP LaserJet Pro",
@@ -77,15 +77,15 @@
         "qr_contenido": "ACT-IMP01-004",
         "qr_imagen_path": "storage/qr/ACT-IMP01-004.png",
         "fecha_registro": {
-            "$date": "2026-11-13T16:00:00-05:00"
+            "$date": "2026-11-20T03:18:24+00:00"
         },
         "updated_at": {
-            "$date": "2026-12-10T16:00:00-05:00"
+            "$date": "2026-12-17T03:18:24+00:00"
         }
     },
     {
         "_id": {
-            "$oid": "675800000000000000000069"
+            "$oid": "6b23548117f2451d250f5c6c"
         },
         "codigo": "ACT-IMP02-005",
         "nombre": "Impresora Epson EcoTank L6270",
@@ -98,15 +98,15 @@
         "qr_contenido": "ACT-IMP02-005",
         "qr_imagen_path": "storage/qr/ACT-IMP02-005.png",
         "fecha_registro": {
-            "$date": "2026-11-14T16:00:00-05:00"
+            "$date": "2026-11-21T03:18:24+00:00"
         },
         "updated_at": {
-            "$date": "2026-12-10T16:00:00-05:00"
+            "$date": "2026-12-17T03:18:24+00:00"
         }
     },
     {
         "_id": {
-            "$oid": "67580000000000000000006a"
+            "$oid": "6b23548117f2451d250f5c6d"
         },
         "codigo": "ACT-PRO01-006",
         "nombre": "Proyector Epson PowerLite X49",
@@ -119,15 +119,15 @@
         "qr_contenido": "ACT-PRO01-006",
         "qr_imagen_path": "storage/qr/ACT-PRO01-006.png",
         "fecha_registro": {
-            "$date": "2026-11-15T16:00:00-05:00"
+            "$date": "2026-11-22T03:18:24+00:00"
         },
         "updated_at": {
-            "$date": "2026-12-10T16:00:00-05:00"
+            "$date": "2026-12-17T03:18:24+00:00"
         }
     },
     {
         "_id": {
-            "$oid": "67580000000000000000006b"
+            "$oid": "6b23548117f2451d250f5c6e"
         },
         "codigo": "ACT-PRO02-007",
         "nombre": "Proyector BenQ MW560",
@@ -140,15 +140,15 @@
         "qr_contenido": "ACT-PRO02-007",
         "qr_imagen_path": "storage/qr/ACT-PRO02-007.png",
         "fecha_registro": {
-            "$date": "2026-11-16T16:00:00-05:00"
+            "$date": "2026-11-23T03:18:24+00:00"
         },
         "updated_at": {
-            "$date": "2026-12-10T16:00:00-05:00"
+            "$date": "2026-12-17T03:18:24+00:00"
         }
     },
     {
         "_id": {
-            "$oid": "67580000000000000000006c"
+            "$oid": "6b23548117f2451d250f5c6f"
         },
         "codigo": "ACT-SWI01-008",
         "nombre": "Switch Cisco Catalyst 2960-X 48P",
@@ -161,15 +161,15 @@
         "qr_contenido": "ACT-SWI01-008",
         "qr_imagen_path": "storage/qr/ACT-SWI01-008.png",
         "fecha_registro": {
-            "$date": "2026-11-17T16:00:00-05:00"
+            "$date": "2026-11-24T03:18:24+00:00"
         },
         "updated_at": {
-            "$date": "2026-12-10T16:00:00-05:00"
+            "$date": "2026-12-17T03:18:24+00:00"
         }
     },
     {
         "_id": {
-            "$oid": "67580000000000000000006d"
+            "$oid": "6b23548117f2451d250f5c70"
         },
         "codigo": "ACT-SWI02-009",
         "nombre": "Switch Aruba Instant On 1930 24G",
@@ -182,15 +182,15 @@
         "qr_contenido": "ACT-SWI02-009",
         "qr_imagen_path": "storage/qr/ACT-SWI02-009.png",
         "fecha_registro": {
-            "$date": "2026-11-18T16:00:00-05:00"
+            "$date": "2026-11-25T03:18:24+00:00"
         },
         "updated_at": {
-            "$date": "2026-12-10T16:00:00-05:00"
+            "$date": "2026-12-17T03:18:24+00:00"
         }
     },
     {
         "_id": {
-            "$oid": "67580000000000000000006e"
+            "$oid": "6b23548117f2451d250f5c71"
         },
         "codigo": "ACT-OTR01-010",
         "nombre": "UPS APC Smart-UPS 3000VA",
@@ -203,15 +203,15 @@
         "qr_contenido": "ACT-OTR01-010",
         "qr_imagen_path": "storage/qr/ACT-OTR01-010.png",
         "fecha_registro": {
-            "$date": "2026-11-19T16:00:00-05:00"
+            "$date": "2026-11-26T03:18:24+00:00"
         },
         "updated_at": {
-            "$date": "2026-12-10T16:00:00-05:00"
+            "$date": "2026-12-17T03:18:24+00:00"
         }
     },
     {
         "_id": {
-            "$oid": "67580000000000000000006f"
+            "$oid": "6b23548117f2451d250f5c72"
         },
         "codigo": "ACT-OTR02-011",
         "nombre": "Punto de Acceso Ubiquiti UniFi U6 Pro",
@@ -224,15 +224,15 @@
         "qr_contenido": "ACT-OTR02-011",
         "qr_imagen_path": "storage/qr/ACT-OTR02-011.png",
         "fecha_registro": {
-            "$date": "2026-11-20T16:00:00-05:00"
+            "$date": "2026-11-27T03:18:24+00:00"
         },
         "updated_at": {
-            "$date": "2026-12-10T16:00:00-05:00"
+            "$date": "2026-12-17T03:18:24+00:00"
         }
     },
     {
         "_id": {
-            "$oid": "675800000000000000000070"
+            "$oid": "6b23548117f2451d250f5c73"
         },
         "codigo": "ACT-LAB02-012",
         "nombre": "Laptop Asus ExpertBook B1",
@@ -245,10 +245,10 @@
         "qr_contenido": "ACT-LAB02-012",
         "qr_imagen_path": "storage/qr/ACT-LAB02-012.png",
         "fecha_registro": {
-            "$date": "2026-11-21T16:00:00-05:00"
+            "$date": "2026-11-28T03:18:24+00:00"
         },
         "updated_at": {
-            "$date": "2026-12-10T16:00:00-05:00"
+            "$date": "2026-12-17T03:18:24+00:00"
         }
     }
 ]

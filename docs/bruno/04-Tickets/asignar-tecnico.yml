@@ -1,0 +1,23 @@
+info:
+  name: Asignar Tecnico al Ticket
+  type: http
+  seq: 4
+
+http:
+  method: PATCH
+  url: "{{base_url}}/tickets/{{ticket_id}}/asignar"
+  headers:
+    - name: Content-Type
+      value: application/json
+    - name: Accept
+      value: application/json
+  body:
+    type: json
+    data: |-
+      {
+        "tecnico_id": "{{tecnico_id}}"
+      }
+
+settings:
+  encodeUrl: true
+  followRedirects: true

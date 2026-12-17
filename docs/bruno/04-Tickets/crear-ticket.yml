@@ -1,0 +1,35 @@
+info:
+  name: Crear Ticket por Codigo de Activo
+  type: http
+  seq: 2
+
+http:
+  method: POST
+  url: "{{base_url}}/tickets"
+  headers:
+    - name: Content-Type
+      value: application/json
+    - name: Accept
+      value: application/json
+  body:
+    type: json
+    data: |-
+      {
+        "activo_codigo": "ACT-LAB01-001",
+        "prioridad": "Alta",
+        "titulo": "Fallo de teclado en estación de laboratorio",
+        "descripcion": "Varias teclas no responden al encender el equipo."
+      }
+
+runtime:
+  scripts:
+    - type: tests
+      code: |
+        const data = res.body && res.body.data;
+        if (data && data.ticket && data.ticket.id) {
+          bru.setEnvVar("ticket_id", data.ticket.id);
+        }
+
+settings:
+  encodeUrl: true
+  followRedirects: true

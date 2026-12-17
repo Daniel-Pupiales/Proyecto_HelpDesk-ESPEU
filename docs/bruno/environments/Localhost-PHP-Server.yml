@@ -1,0 +1,14 @@
+name: Localhost-PHP-Server
+variables:
+  - name: base_url
+    value: http://localhost:8000/api
+    secret: false
+  - name: activo_id
+    value: ""
+    secret: false
+  - name: ticket_id
+    value: ""
+    secret: false
+  - name: tecnico_id
+    value: ""
+    secret: false
